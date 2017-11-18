@@ -1,5 +1,6 @@
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting#impersonate-a-user-in-a-script)
+* [Script Include : Multiple Inclusion)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#script-include--multiple-inclusion)
 * [Force an update on record(s)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
 
 ***
@@ -66,10 +67,15 @@ You are now able to declare the main Script Include with two first Script Includ
     var mainScriptInclude = Class.create();
     mainScriptInclude.prototype = Object.extendsObject(scriptLog, scriptUtil.prototype);
     // mainScriptInclude have now methods of scriptLog and scriptUtil as local methods
+    // Extend again the mainScriptInclude by adding other methods
     mainScriptInclude.prototype = Object.extendsObject(mainScriptInclude, {
         initialize: function() {
             gs.info('scriptLog method said : ' + this.enableDebug(true); // Result : true
             gs.info('scriptUtil method said : ' + this._isUtil()); // Result : false
+        },
+        
+        process: function() {
+            gs.info('Processing...');
         },
         
         type: 'mainScriptInclude'
