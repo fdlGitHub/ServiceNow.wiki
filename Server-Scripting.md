@@ -1,6 +1,6 @@
-* [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting/_edit#evaluate-a-script)
+* [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting#impersonate-a-user-in-a-script)
-
+* [Force an update on records](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
 
 ***
 
@@ -42,6 +42,10 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
 ## Force an update on record(s)
 
 You can update records (run Business Rules) without updating a field. To do it, you need to use the setForceUpdate methog of the GlideRecord object.
+
+Available only in the Global scope.
+
+Service Now Documentation : [setForceUpdate](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_GlideRecord-setForceUpdate_Boolean)
 
     // Replace <TABLE_NAME> by the name of a table (e.g : incident)
     var tableGR = new GlideRecord('<TABLE_NAME>');
