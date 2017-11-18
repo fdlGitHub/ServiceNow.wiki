@@ -1,0 +1,48 @@
+Check if field is present on the form
+if (g_form.getControl('location')) {
+    g_form.setValue('location', caller.location);
+
+Check if field is displayed
+ g_form.isDisplayNone(g_form.getGlideUIElement('u_affected_user'), g_form.getControl('u_affected_user'))
+
+Check email
+isEmailValid(callerEmail)
+
+
+Multiple Include Script Include
+
+
+Force Update on record
+var tableGR = new GlideRecord('TABLE_NAME');
+tableGR.query(); 
+while(tableGR.next()) { 
+    tableGR.setForceUpdate(true); 
+    tableGR.update(); 
+}
+
+
+
+// Hide title on a form
+$j($j('[tab_caption="Contact Information"]').find('.row')[2]).css('display', 'none');
+
+
+Scheduled import 
+var gdt = new GlideDateTime();
+var date = gdt.getDate();
+
+var morning = new GlideDateTime();
+var evening = new GlideDateTime();
+
+morning.setDisplayValue(date + " 05:00:00");
+evening.setDisplayValue(date + " 22:00:00");
+
+if(gdt.getDayOfWeekLocalTime() == 6 || gdt.getDayOfWeekLocalTime() == 7) {
+	// Week-end
+	answer = false;
+}
+else {
+	if(gdt.compareTo(morning) != 1 ||  evening.compareTo(gdt) != 1) {
+		// Night
+		answer = false;
+	}
+}
