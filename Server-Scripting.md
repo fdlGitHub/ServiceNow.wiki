@@ -33,4 +33,17 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
     
     // Go back to the previous user
     gs.getSession().impersonate(currentUser);
-    
+
+
+***
+## Multiple Include Script Include
+
+***
+## Force an update on recor(s)
+
+    var tableGR = new GlideRecord('TABLE_NAME');
+    tableGR.query();
+    while(tableGR.next()) {
+        tableGR.setForceUpdate(true);
+        tableGR.update();
+    }
