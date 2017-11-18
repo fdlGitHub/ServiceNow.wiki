@@ -46,3 +46,8 @@ else {
 		answer = false;
 	}
 }
+
+getRefRecord()
+
+Reference Fields
+g_form.setValue('u_affected_user', g_form.getValue(‘contact’), g_form.getDisplayBox('contact').value);
