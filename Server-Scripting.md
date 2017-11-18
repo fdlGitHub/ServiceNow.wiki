@@ -38,6 +38,14 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
 ***
 ## Script Include : Multiple Inclusion
 
+    var ScriptInclude1 = Class.create();
+    ScriptInclude1.prototype = Object.extendsObject(ScriptInclude2, ScriptInclude3.prototype);
+    ScriptInclude1.prototype = Object.extendsObject(ScriptInclude1, {
+        initialize: function() {
+        },
+        
+        type: 'ScriptInclude1'
+    });
 
 
 ***
