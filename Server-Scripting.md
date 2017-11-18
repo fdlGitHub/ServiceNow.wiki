@@ -1,6 +1,6 @@
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting#impersonate-a-user-in-a-script)
-* [Force an update on records](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
+* [Force an update on record(s)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
 
 ***
 
@@ -36,7 +36,9 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
 
 
 ***
-## Multiple Include Script Include
+## Script Include : Multiple Inclusion
+
+
 
 ***
 ## Force an update on record(s)
