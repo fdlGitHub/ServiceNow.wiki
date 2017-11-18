@@ -38,13 +38,38 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
 ***
 ## Script Include : Multiple Inclusion
 
-    var ScriptInclude1 = Class.create();
-    ScriptInclude1.prototype = Object.extendsObject(ScriptInclude2, ScriptInclude3.prototype);
-    ScriptInclude1.prototype = Object.extendsObject(ScriptInclude1, {
-        initialize: function() {
+Declare your first Script Include (e.g : scriptLog)
+    var scriptLog= Class.create();
+    scriptLog.prototype = {
+        enableDebug: function(value) {
+            return value;
         },
         
-        type: 'ScriptInclude1'
+        type: 'scriptLog'
+    };
+
+
+Then declare a new one (e.g : scriptUtil)
+    var scriptUtil = Class.create();
+    scriptUtil.prototype = {
+        _isUtil: function() {
+            return false;
+        },
+        
+        type: 'scriptUtil'
+    };
+
+You are now able to declare the main Script Include with two first Script Include as extension
+    var mainScriptInclude = Class.create();
+    mainScriptInclude.prototype = Object.extendsObject(scriptLog, scriptLog.prototype);
+    // mainScriptInclude have now methods of scriptLog and scriptLog as local methods
+    mainScriptInclude.prototype = Object.extendsObject(mainScriptInclude, {
+        initialize: function() {
+            gs.info('scriptLog method said : ' + this.enableDebug(true); // Result : true
+            gs.info('scriptUtil method said : ' + this._isUtil()); // Result : false
+        },
+        
+        type: 'mainScriptInclude'
     });
 
 
