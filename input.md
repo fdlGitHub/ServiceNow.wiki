@@ -61,3 +61,22 @@ gs.print(gs.getUser().getFullName());
 Check if date is in schedule
 var sched = new  GlideSchedule('0bcff0d12c126200f12730bcff50c742'); //this is OOB schedule for US holidays (and yesterday is holiday as labor day)
 var inSched = sched.isInSchedule(new GlideDateTime());
+
+// Service Portal Notifications
+
+            $rootScope.$on("$$uiNotification", function(event, notifications) {
+                        event.stopPropagation();
+                        var newNotifications = function (array) {
+                                    var uiNotification = {};
+                                    return array.filter(function (obj) {
+                                               var container = obj.message + '|' + obj.type;
+                                               if (!uiNotification[container]) {
+                                                           uiNotification[container] = true;
+                                                           return true;
+                                               }
+                                    });
+                        }(notifications);
+                        
+                        $rootScope.$broadcast("$$uiNotification.dismiss");
+                        $rootScope.$broadcast("$$uiNotification", newNotifications);
+            });
