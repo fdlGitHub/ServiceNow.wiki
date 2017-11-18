@@ -39,9 +39,13 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
 ## Multiple Include Script Include
 
 ***
-## Force an update on recor(s)
+## Force an update on record(s)
 
-    var tableGR = new GlideRecord('TABLE_NAME');
+You can update records (run Business Rules) without updating a field. To do it, you need to use the setForceUpdate methog of the GlideRecord object.
+
+    // Replace <TABLE_NAME> by the name of a table (e.g : incident)
+    var tableGR = new GlideRecord('<TABLE_NAME>');
+    // Apply a query if necessary
     tableGR.query();
     while(tableGR.next()) {
         tableGR.setForceUpdate(true);
