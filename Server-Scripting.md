@@ -39,6 +39,7 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
 ## Script Include : Multiple Inclusion
 
 Declare your first Script Include (e.g : scriptLog)
+
     var scriptLog= Class.create();
     scriptLog.prototype = {
         enableDebug: function(value) {
@@ -50,6 +51,7 @@ Declare your first Script Include (e.g : scriptLog)
 
 
 Then declare a new one (e.g : scriptUtil)
+
     var scriptUtil = Class.create();
     scriptUtil.prototype = {
         _isUtil: function() {
@@ -60,9 +62,10 @@ Then declare a new one (e.g : scriptUtil)
     };
 
 You are now able to declare the main Script Include with two first Script Include as extension
+
     var mainScriptInclude = Class.create();
-    mainScriptInclude.prototype = Object.extendsObject(scriptLog, scriptLog.prototype);
-    // mainScriptInclude have now methods of scriptLog and scriptLog as local methods
+    mainScriptInclude.prototype = Object.extendsObject(scriptLog, scriptUtil.prototype);
+    // mainScriptInclude have now methods of scriptLog and scriptUtil as local methods
     mainScriptInclude.prototype = Object.extendsObject(mainScriptInclude, {
         initialize: function() {
             gs.info('scriptLog method said : ' + this.enableDebug(true); // Result : true
