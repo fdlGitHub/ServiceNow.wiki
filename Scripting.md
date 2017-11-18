@@ -1,5 +1,5 @@
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting/_edit#evaluate-a-script)
-* 
+* [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Scripting#impersonate-a-user-in-a-script)
 
 
 ***
@@ -21,8 +21,6 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
     answer = evaluator.evaluateScript(GlideRecord, Field_Name, parms);
     
     gs.info(answer);
-
-
 
 
 ***
