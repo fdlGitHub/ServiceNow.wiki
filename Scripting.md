@@ -12,7 +12,7 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
     
     var gr = new GlideRecord('incident');
     gr.short_description = "gs.info('Evaluated Script')";
-    answer = evaluator.evaluateScript(GlideRecord Object, Field name of the GlideRecord, parms);
+    answer = evaluator.evaluateScript(GlideRecord, Field_Name, parms);
     
     gs.info(answer);
 	
