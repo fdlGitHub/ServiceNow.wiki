@@ -51,3 +51,13 @@ getRefRecord()
 
 Reference Fields
 g_form.setValue('u_affected_user', g_form.getValue(‘contact’), g_form.getDisplayBox('contact').value);
+
+Impersonating
+gs.getSession().impersonate('51174e3e30e5f40044022fa6ea2cebad');
+gs.print(gs.getUser().getFullName());
+gs.getSession().impersonate('e262dec62090410099a381b9e39ff768');
+gs.print(gs.getUser().getFullName());
+
+Check if date is in schedule
+var sched = new  GlideSchedule('0bcff0d12c126200f12730bcff50c742'); //this is OOB schedule for US holidays (and yesterday is holiday as labor day)
+var inSched = sched.isInSchedule(new GlideDateTime());
