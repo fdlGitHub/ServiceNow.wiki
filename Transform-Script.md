@@ -1,4 +1,4 @@
-** Transform Script
+## Transform Script
 
 When a line is ignore, transform script onAfter is always executed. To skip the execution of the transform script use the following code :
 
