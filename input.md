@@ -1,5 +1,30 @@
 Script loader
 
+        // Change the parameter v1 for each new release of the UI Script UIScriptName
+	// For a development phase, clear the cache to can use the last version of the UI Script
+	ScriptLoader.getScripts('UIScriptName.jsdbx?v1', function() {});
+
+    
+	// Use the UIScriptName UI Script loaded by the OnLoad Client Script
+	if(typeof UIScriptName != "undefined") {
+		UIScriptName.testFunc();
+	}
+
+    var UIScriptName = Class.create();
+    
+    UIScriptName.prototype = {
+	initialize: function() {
+	},
+	
+	testFunc: function() {
+		alert('testFunc in UIScriptName');
+	},
+	
+	type: 'UIScriptName'
+    };
+
+    // Initilialise UIScriptName object
+    UIScriptName = new UIScriptName();
 
 Check email
 isEmailValid(callerEmail)
