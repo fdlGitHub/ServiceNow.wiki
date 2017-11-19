@@ -1,10 +1,8 @@
-Check if field is present on the form
-if (g_form.getControl('location')) {
-    g_form.setValue('location', caller.location);
+Script loader
+
 
 Check email
 isEmailValid(callerEmail)
-
 
 
 // Hide title on a form
