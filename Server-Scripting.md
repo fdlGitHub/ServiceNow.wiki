@@ -3,6 +3,7 @@
 * [Script Include : Multiple Inclusion](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#script-include--multiple-inclusion)
 * [Force an update on record(s)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
+* [Checking date against schedule](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#checking-date-against-schedule)
 
 ***
 
@@ -119,6 +120,7 @@ Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com
 ## Checking date against schedule
 
 Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
+
     var scheduleGS = new  GlideSchedule('<SYS_ID>');
     var inSchedule = scheduleGS.isInSchedule(new GlideDateTime());
 
