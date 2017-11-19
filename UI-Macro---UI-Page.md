@@ -20,5 +20,9 @@ Loading UI Script / Style sheet in UI Page
 	
 
 
+Import Angular into UI Page
+	<!-- importing angular framework from the SN system -->
+ <g:requires name="scripts/angular_includes_1.4.js" includes="true" />
+
 
 Formatter -> Get current record
