@@ -2,6 +2,7 @@
 * [Field is visible on a form](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-visible-on-a-form)
 * [Set reference fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-reference-fields)
 * [Get the display value of a reference field](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#get-the-display-value-of-a-reference-field)
+* [Limit number of Client Scripts](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#limit-number-of-client-scripts)
 
 
 ***
@@ -26,3 +27,44 @@ To limit client/server communication and keeping a good user experience (prevent
 ## Get the display value of a reference field
 
     g_form.getDisplayBox('<Field_Name>').value
+
+
+***
+## Limit number of Client Scripts
+To limit client/server communication and keeping a good user experience (prevent performance issue), don't write multiple client scripts with multiple server call (GlideAjax, g_form.getReference, etc...) and use a UI Script.
+
+Example : 
+#### Define your UI Script
+Create a UI Script like a Script Include 
+
+    var UIScriptName = Class.create();
+    
+    UIScriptName.prototype = {
+        initialize: function() {
+        },
+        
+        testFunc: function() {
+            alert('testFunc in UIScriptName');
+        },
+        
+        type: 'UIScriptName'
+    };
+    
+    // Initilialise UIScriptName object
+    UIScriptName = new UIScriptName();
+
+#### Load the UI Script when the form is loaded :
+Create a Client Script on load and add following lines. Don't forgot to update the v1 parameter at each version you want deployed on other instances.
+
+    // Change the parameter v1 for each new release of the UI Script UIScriptName
+    // For a development phase, clear the cache to can use the last version of the UI Script
+    ScriptLoader.getScripts('UIScriptName.jsdbx?v1', function() {});
+
+#### Run a function when a field change
+Create an onChange Client Script and call the function where all the to do is present.
+
+    // Use the UIScriptName UI Script loaded by the OnLoad Client Script
+    if(typeof UIScriptName != "undefined") {
+        UIScriptName.testFunc();
+    }
+
