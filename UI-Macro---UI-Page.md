@@ -18,3 +18,7 @@ Loading UI Script / Style sheet in UI Page
 		</j:if>
 	</j:forEach>
 	
+
+
+
+Formatter -> Get current record
