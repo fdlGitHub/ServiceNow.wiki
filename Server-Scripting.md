@@ -19,6 +19,8 @@ In the following example, current is a record of the Incident table
     gs.log('eMail address : ' + callerGR.email); // Instead of current.caller_id.email
     gs.log('eMail address : ' + callerGR.vip); // Instead of current.caller_id.vip
 
+Service Now Documentation : [getRefRecord()](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideElementGetRefRecord)
+
 ***
 ## Evaluate a script
 The method **eval(<STRING_TO_BE_EVALUATED>)** is deprecated. It was replaced by the GlideScopedEvaluator object.
