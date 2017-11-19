@@ -33,7 +33,8 @@ To limit client/server communication and keeping a good user experience (prevent
 ## Limit number of Client Scripts
 To limit client/server communication and keeping a good user experience (prevent performance issue), don't write multiple client scripts with multiple server call (GlideAjax, g_form.getReference, etc...) and use a UI Script.
 
-Example : 
+When you use the _g_form.getReference_ method, keep the result in a global variable of the UI Script and re-use this variable while the reference field is not updated.
+
 #### Define your UI Script
 Create a UI Script like a Script Include 
 
