@@ -22,5 +22,3 @@ else {
 		answer = false;
 	}
 }
-
-getRefRecord()
