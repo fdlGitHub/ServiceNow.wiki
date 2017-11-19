@@ -121,6 +121,8 @@ Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com
 
 Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
 
+    var gdt = new GlideDateTime('2017-11-20 15:00:00');
+    
     var scheduleGS = new  GlideSchedule('<SYS_ID>');
-    var inSchedule = scheduleGS.isInSchedule(new GlideDateTime());
+    var inSchedule = scheduleGS.isInSchedule(gdt);
 
