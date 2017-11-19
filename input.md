@@ -1,8 +1,3 @@
-
-Check email
-isEmailValid(callerEmail)
-
-
 // Hide title on a form
 $j($j('[tab_caption="Contact Information"]').find('.row')[2]).css('display', 'none');
 
