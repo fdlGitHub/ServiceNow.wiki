@@ -102,11 +102,12 @@ Service Now Documentation : [setForceUpdate](https://developer.servicenow.com/ap
 
 ***
 ## Decrypt password
-Password-2 fields could be decrypted
+To obtain the clear text value of Password (2 way encrypted) fields, use following script :
 
 ### Global Scope
 
 ### Application Scope
+
 
    gr.password.getDecryptedValue()
 
