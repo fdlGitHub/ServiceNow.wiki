@@ -3,6 +3,7 @@
 * [Set reference fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-reference-fields)
 * [Get the display value of a reference field](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#get-the-display-value-of-a-reference-field)
 * [Limit number of Client Scripts](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#limit-number-of-client-scripts)
+* [Check eMail entry](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#check-email-entry)
 
 
 ***
