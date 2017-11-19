@@ -1,3 +1,4 @@
+* [Dot-Walking or getRefRecord](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#dot-walking-or-getRefRecord)
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
 * [Script Include : Multiple Inclusion](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#script-include--multiple-inclusion)
@@ -6,7 +7,19 @@
 * [Checking date against schedule](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#checking-date-against-schedule)
 
 ***
+## Dot-Walking or getRefRecord
+The dot-walking is deprecated. It was replaced by the **getRefRecord()** method.
 
+To prevent performance issue (each dot-walking generate a SQL request) and to can validate an API before publish it into the Service Now Store, it's recommanded to use the getRefRecord method and to stock the result into a variable to be able to re-use it each time it's needed.
+
+In the following example, current is a record of the Incident table
+
+    var callerGR = current.caller_id.getRefRecord();
+    
+    gs.log('eMail address : ' + callerGR.email); // Instead of current.caller_id.email
+    gs.log('eMail address : ' + callerGR.vip); // Instead of current.caller_id.vip
+
+***
 ## Evaluate a script
 The method **eval(<STRING_TO_BE_EVALUATED>)** is deprecated. It was replaced by the GlideScopedEvaluator object.
 
