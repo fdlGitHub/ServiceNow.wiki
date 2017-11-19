@@ -99,3 +99,15 @@ Service Now Documentation : [setForceUpdate](https://developer.servicenow.com/ap
         tableGR.setForceUpdate(true);
         tableGR.update();
     }
+
+***
+## Decrypt password
+Password-2 fields could be decrypted
+
+### Global Scope
+
+### Application Scope
+
+   gr.password.getDecryptedValue()
+
+Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
