@@ -20,3 +20,8 @@ To limit client/server communication and keeping a good user experience, when yo
 ## Get the display value of a reference field present on a form
 
     g_form.getDisplayBox('<Field_Name>').value
+
+***
+## Check if field is present on a form 
+
+    g_form.getControl('<Field_Name>')
