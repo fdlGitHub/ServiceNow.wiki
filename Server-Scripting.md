@@ -45,8 +45,10 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
 ## Impersonate a user in a script
 
     var currentUser = gs.getUserID();
+    
     // Replace <USER_SYS_ID> with the sys_id of the user you would like to impersonate
     gs.getSession().impersonate('<USER_SYS_ID>');
+    
     // Do something
     
     // Go back to the previous user
