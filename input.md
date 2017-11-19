@@ -56,7 +56,3 @@ else {
 }
 
 getRefRecord()
-
-Check if date is in schedule
-var sched = new  GlideSchedule('0bcff0d12c126200f12730bcff50c742'); //this is OOB schedule for US holidays (and yesterday is holiday as labor day)
-var inSched = sched.isInSchedule(new GlideDateTime());
