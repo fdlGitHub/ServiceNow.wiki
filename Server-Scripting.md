@@ -87,7 +87,7 @@ You are now able to declare the main Script Include with two first Script Includ
 
 You can update records (run Business Rules) without updating a field. To do it, you need to use the setForceUpdate methog of the GlideRecord object.
 
-Available only in the Global scope.
+**Available only in the Global scope.**
 
 Service Now Documentation : [setForceUpdate](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_GlideRecord-setForceUpdate_Boolean)
 
