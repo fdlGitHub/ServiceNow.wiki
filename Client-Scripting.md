@@ -18,7 +18,7 @@
 ***
 ## Set reference fields
 
-To limit client/server communication and keeping a good user experience, when you set the value of a reference field, set also the display value.
+To limit client/server communication and keeping a good user experience (prevent performance issue), when you set the value of a reference field, set also the display value.
 
     g_form.setValue('<Field_Name>', <SYS_ID>, <Display_Value>);
 
