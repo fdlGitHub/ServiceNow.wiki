@@ -114,3 +114,11 @@ Replace <Field_Name> by the password field name whom you want have
     gr.<Field_Name>.getDecryptedValue()
 
 Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
+
+***
+## Checking date against schedule
+
+Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
+    var scheduleGS = new  GlideSchedule('<SYS_ID>');
+    var inSchedule = scheduleGS.isInSchedule(new GlideDateTime());
+
