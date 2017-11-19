@@ -61,6 +61,8 @@ Create a Client Script on load and add following lines. Don't forgot to update t
     // For a development phase, clear the cache to can use the last version of the UI Script
     ScriptLoader.getScripts('UIScriptName.jsdbx?v1', function() {});
 
+Service Now Documentation : [ScriptLoader](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=c_ScriptLoaderAPI)
+
 #### Run a function when a field change
 Create an onChange Client Script and call the function where all the to do is present.
 
