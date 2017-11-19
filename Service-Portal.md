@@ -1,4 +1,4 @@
-## Remove duplicates entry in Service Portal Notification
+## Remove duplicates into notifications
 
     $rootScope.$on("$$uiNotification", function(event, notifications) {
         event.stopPropagation();
