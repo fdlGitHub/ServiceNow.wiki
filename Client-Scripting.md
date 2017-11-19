@@ -69,3 +69,8 @@ Create an onChange Client Script and call the function where all the to do is pr
         UIScriptName.testFunc();
     }
 
+***
+## Check eMail entry
+Use the following method to check if the eMail entry have the correct syntax.
+
+    isEmailValid('<eMail_address>')
