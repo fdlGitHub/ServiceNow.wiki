@@ -2,9 +2,6 @@ Check if field is present on the form
 if (g_form.getControl('location')) {
     g_form.setValue('location', caller.location);
 
-Check if field is displayed
- g_form.isDisplayNone(g_form.getGlideUIElement('u_affected_user'), g_form.getControl('u_affected_user'))
-
 Check email
 isEmailValid(callerEmail)
 
@@ -36,9 +33,6 @@ else {
 }
 
 getRefRecord()
-
-Reference Fields
-g_form.setValue('u_affected_user', g_form.getValue(‘contact’), g_form.getDisplayBox('contact').value);
 
 Check if date is in schedule
 var sched = new  GlideSchedule('0bcff0d12c126200f12730bcff50c742'); //this is OOB schedule for US holidays (and yesterday is holiday as labor day)
