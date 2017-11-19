@@ -108,7 +108,8 @@ To obtain the clear text value of Password (2 way encrypted) fields, use followi
 
 ### Application Scope
 
+Replace <Field_Name> by the password field name whom you want have
 
-   gr.password.getDecryptedValue()
+    gr.<Field_Name>.getDecryptedValue()
 
 Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
