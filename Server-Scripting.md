@@ -34,11 +34,12 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
     var parms = {};
     parms.key1 = 'value1';
     
-    var gr = new GlideRecord('incident');
-    gr.short_description = "gs.info('Evaluated Script')";
-    answer = evaluator.evaluateScript(GlideRecord, Field_Name, parms);
+    var gr = new GlideRecord('content_page_rule');
+    gr.get('46bbe1390a0a0b170039d28d0e7b9973');
+    // advanced_condition = gs.getUser().hasRoles();
+    answer = evaluator.evaluateScript(gr, 'advanced_condition', parms);
     
-    gs.info(answer);
+    gs.info(answer); // true
 
 
 ***
