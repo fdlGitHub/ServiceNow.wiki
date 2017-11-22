@@ -26,3 +26,9 @@ Import Angular into UI Page
 
 
 Formatter -> Get current record
+
+
+
+
+	<!-- Récupération des paramètres passé lors de l'appel de l'UI Page -->
+	<g:evaluate var="jvar_task_id" expression="RP.getWindowProperties().get('task_id')" />
