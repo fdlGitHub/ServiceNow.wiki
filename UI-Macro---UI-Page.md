@@ -2,7 +2,7 @@ Loading UI Script / Style sheet in UI Page
 
 
 
-<!--  8f925fb724a72200f127f3f7fdc87b7a is the sys_id of Style Sheet name "(SCM) Style Sheet for Select Affected CI pop-up" -->
+        <!--  8f925fb724a72200f127f3f7fdc87b7a is the sys_id of Style Sheet name "(SCM) Style Sheet for Select Affected CI pop-up" -->
 	<g:evaluate var="jvar_list_style_sheets" object="true" expression="new Array('8f925fb724a72200f127f3f7fdc87b7a');"/>
 	
 	<j:forEach items="${jvar_list_style_sheets}" var="jvar_style_sheets">
@@ -18,6 +18,23 @@ Loading UI Script / Style sheet in UI Page
 		</j:if>
 	</j:forEach>
 	
+
+
+    <!--  5d290a25b95cf100021e08e2cf438edc is the sys_id of 'AddressSuggestions' UI Scripts -->
+    <g:evaluate var="jvar_list_ui_scripts" object="true" expression="new Array('5d290a25b95cf100021e08e2cf438edc');"/>
+    
+    <j:forEach items="${jvar_list_ui_scripts}" var="jvar_ui_script">
+    <!-- We call UI Scripts. It's an obligation to run execut client function -->
+        <g:evaluate var="jvar_is_valid_ui_script">
+          var UIscriptGR = new GlideRecord('sys_ui_script');
+          UIscriptGR.get("${jvar_ui_script}");
+      </g:evaluate>
+      <j:if test="${jvar_is_valid_ui_script}">
+      <!--  Creating command lines to load the UI Scripts.
+          Nb: UI Scripts are loaded into the browser cache. We move the date of update files for that the browser always use the most recent version of the files. -->
+          <script language="javascript" src="${UIscriptGR.name}.jsdbx?v=${UIscriptGR.sys_updated_on.getGlideObject().getNumericValue()}" />
+        </j:if>
+    </j:forEach>
 
 
 Import Angular into UI Page
