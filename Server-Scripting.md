@@ -127,7 +127,9 @@ To obtain the clear text value of Password (2 way encrypted) fields, use followi
 ### Global Scope
 
     var Encrypter = new GlideEncrypter();  
-    var decrypted = Encrypter.decrypt(<Encrypted value>);
+    Encrypter.decrypt(<Encrypted value>);
+
+Service Now Documentation : [GlideEncrypterAPI](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=GlideEncrypterAPI)
 
 ### Application Scope
 
