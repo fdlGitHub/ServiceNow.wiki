@@ -125,6 +125,8 @@ Service Now Documentation : [setForceUpdate](https://developer.servicenow.com/ap
 To obtain the clear text value of Password (2 way encrypted) fields, use following script :
 
 ### Global Scope
+var Encrypter = new GlideEncrypter();  
+var decrypted = Encrypter.decrypt(<Encrypted value>);
 
 ### Application Scope
 
