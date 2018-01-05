@@ -1,6 +1,6 @@
 * [Loading UI Script(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-scripts)
 * [Loading Style Sheet(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#style-sheets)
-
+* [Import AngularJS into a UI Page](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#import-angularjs-into-a-ui-page)
 ***
 ## Loading UI Script(s)
 UI Scripts could be loaded in the same time than the UI Page or the UI Macro.
@@ -92,9 +92,8 @@ Style Sheets could be loaded in the same time than the UI Page or the UI Macro.
 
 
 ***
-## Import Angular into a UI Page
-Add the following line at the begining of the UI Page.
-
+## Import AngularJS into a UI Page
+Add the following line at the begining of the UI Page to import the ServiceNow AngularJS framework.
 
 #### Jakarta
     <!-- importing angular framework from the SN system -->
