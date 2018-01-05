@@ -1,5 +1,5 @@
-* [Loading UI Script(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-script(s))
-* [Loading Style Sheet(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#style-sheet(s))
+* [Loading UI Script(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-scripts)
+* [Loading Style Sheet(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#style-sheets)
 
 ***
 ## Loading UI Script(s)
@@ -48,41 +48,49 @@ UI Scripts could be loaded in the same time than the UI Page or the UI Macro.
 
 ***
 ## Loading Style Sheet(s)
+Style Sheets could be loaded in the same time than the UI Page or the UI Macro.
 
-        <!--  8f925fb724a72200f127f3f7fdc87b7a is the sys_id of Style Sheet name "(SCM) Style Sheet for Select Affected CI pop-up" -->
-	<g:evaluate var="jvar_list_style_sheets" object="true" expression="new Array('8f925fb724a72200f127f3f7fdc87b7a');"/>
-	
-	<j:forEach items="${jvar_list_style_sheets}" var="jvar_style_sheets">
-		<!-- We call Style Sheets. It's an obligation for realize the design -->
-		<g:evaluate var="jvar_is_valid_style_sheet">
-			var StyleSheetGR = new GlideRecord('content_css');
-			StyleSheetGR.get("${jvar_style_sheets}");
-		</g:evaluate>
-		<j:if test="${jvar_is_valid_style_sheet}">
-			<!--  Creating command lines to load the CSS file.
-			  Nb: Style Sheets are loaded into the browser cache. We move the date of update files for that the browser always use the most recent version of the files. -->
-			  <link type="text/css" rel="stylesheet" href="${StyleSheetGR.getUniqueValue()}.cssdbx?v=${StyleSheetGR.sys_updated_on.getGlideObject().getNumericValue()}" />
-		</j:if>
-	</j:forEach>
-	
+### Global Scope
+
+    <!--  8f925fb724a72200f127f3f7fdc87b7a is the sys_id of Style Sheet name "AddressSuggestions" -->
+    <!--  9g925fb724a72200f127f3f7fdc87b8b is the sys_id of Style Sheet name "AddressSuggestions" -->
+    <g:evaluate var="jvar_list_style_sheets" object="true" expression="new Array('8f925fb724a72200f127f3f7fdc87b7a', '9g925fb724a72200f127f3f7fdc87b8b');"/>
+    
+    <j:forEach items="${jvar_list_style_sheets}" var="jvar_style_sheets">
+        <!-- We call Style Sheets. It's an obligation for realize the design -->
+        <g:evaluate var="jvar_is_valid_style_sheet">
+            var StyleSheetGR = new GlideRecord('content_css');
+            StyleSheetGR.get("${jvar_style_sheets}");
+        </g:evaluate>
+        <j:if test="${jvar_is_valid_style_sheet}">
+            <!--  Creating command lines to load the CSS file.
+                  Nb: Style Sheets are loaded into the browser cache. We move the date of update files for that the browser always use the most recent version of the files. -->
+            <link type="text/css" rel="stylesheet" href="${StyleSheetGR.getUniqueValue()}.cssdbx?v=${StyleSheetGR.sys_updated_on.getGlideObject().getNumericValue()}" />
+        </j:if>
+    </j:forEach>
 
 
-        <!--  88026868db6b030044edd421cf9619d0 is the sys_id of Style Sheet name "(DpyMgmt) Main page" -->
-	<g:evaluate var="jvar_list_style_sheets" object="true" expression="new Array('88026868db6b030044edd421cf9619d0');"/>
-	
-	<j:forEach items="${jvar_list_style_sheets}" var="jvar_style_sheets">
-		<!-- We call Style Sheets. It's an obligation for realize the design -->
-		<g:evaluate var="jvar_is_valid_style_sheet">
-			var StyleSheetGR = new GlideRecord('content_css');
-			StyleSheetGR.get("${jvar_style_sheets}");
-		</g:evaluate>
-		<j:if test="${jvar_is_valid_style_sheet}">
-			<!--  Creating command lines to load the CSS file.
-	Nb: Style Sheets are loaded into the browser cache. We move the date of update files for that the browser always use the most recent version of the files. -->
-			<link type="text/css" rel="stylesheet" href="${StyleSheetGR.getUniqueValue()}.cssdbx?v=${(new GlideDateTime(StyleSheetGR.sys_updated_on)).getNumericValue()}" />
-		</j:if>
-	</j:forEach>
-	
+### Application Scope
+
+    <!--  8f925fb724a72200f127f3f7fdc87b7a is the sys_id of Style Sheet name "AddressSuggestions" -->
+    <!--  9g925fb724a72200f127f3f7fdc87b8b is the sys_id of Style Sheet name "AddressSuggestions" -->
+    <g:evaluate var="jvar_list_style_sheets" object="true" expression="new Array('8f925fb724a72200f127f3f7fdc87b7a', '9g925fb724a72200f127f3f7fdc87b8b');"/>
+    
+    <j:forEach items="${jvar_list_style_sheets}" var="jvar_style_sheets">
+        <!-- We call Style Sheets. It's an obligation for realize the design -->
+        <g:evaluate var="jvar_is_valid_style_sheet">
+            var StyleSheetGR = new GlideRecord('content_css');
+            StyleSheetGR.get("${jvar_style_sheets}");
+        </g:evaluate>
+        <j:if test="${jvar_is_valid_style_sheet}">
+            <!--  Creating command lines to load the CSS file.
+                  Nb: Style Sheets are loaded into the browser cache. We move the date of update files for that the browser always use the most recent version of the files. -->
+            <link type="text/css" rel="stylesheet" href="${StyleSheetGR.getUniqueValue()}.cssdbx?v=${(new GlideDateTime(StyleSheetGR.sys_updated_on)).getNumericValue()}" />
+        </j:if>
+    </j:forEach>
+
+
+***
 	
 
 
