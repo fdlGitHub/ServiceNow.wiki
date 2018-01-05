@@ -4,6 +4,7 @@ Welcome to the ServiceNow wiki!
 * [Server Scripting](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting)
 * [Service Portal](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal)
 * [Transform Script](https://github.com/fdlGitHub/ServiceNow/wiki/Transform-Script)
+* [UI Page and UI Macro](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro)
 
 
 http://spshell.blogspot.ch/2015/01/sharepoint-2013-rest-api-reference.html
