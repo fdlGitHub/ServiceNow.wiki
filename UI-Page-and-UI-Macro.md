@@ -1,4 +1,6 @@
 * [Loading UI Script(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-scripts)
+** [Global Scope](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-scripts)
+** [Application Scope](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-scripts)
 * [Loading Style Sheet(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#style-sheets)
 
 ***
