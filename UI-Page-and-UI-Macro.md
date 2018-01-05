@@ -1,6 +1,4 @@
 * [Loading UI Script(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-scripts)
-** [Global Scope](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-scripts)
-** [Application Scope](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-scripts)
 * [Loading Style Sheet(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#style-sheets)
 
 ***
@@ -92,16 +90,20 @@ Style Sheets could be loaded in the same time than the UI Page or the UI Macro.
     </j:forEach>
 
 
+
 ***
-	
+## Import Angular into a UI Page
+Add the following line at the begining of the UI Page.
 
 
+#### Jakarta
+    <!-- importing angular framework from the SN system -->
+    Jakarta :  <g:requires name="scripts/angular_includes_1.5.11.js" includes="true" />
 
-Import Angular into UI Page
 
-	<!-- importing angular framework from the SN system -->
-        Helsinki : <g:requires name="scripts/angular_includes_1.4.js" includes="true" />
-        Jakarta :  <g:requires name="scripts/angular_includes_1.5.11.js" includes="true" />
+#### Helsinki
+    <!-- importing angular framework from the SN system -->
+    Helsinki : <g:requires name="scripts/angular_includes_1.4.js" includes="true" />
 
 
 Formatter -> Get current record
