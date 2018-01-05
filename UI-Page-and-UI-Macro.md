@@ -1,6 +1,5 @@
 * [Loading UI Script(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#loading-ui-script(s))
-Loading UI Script / Style sheet in UI Page
-
+* [Loading Style Sheet(s)](https://github.com/fdlGitHub/ServiceNow/wiki/UI-Page-and-UI-Macro/#style-sheet(s))
 
 ***
 ## Loading UI Script(s)
@@ -15,13 +14,13 @@ UI Scripts could be loaded in the same time than the UI Page or the UI Macro.
     <j:forEach items="${jvar_list_ui_scripts}" var="jvar_ui_script">
     <!-- We call UI Scripts. It's an obligation to run execut client function -->
         <g:evaluate var="jvar_is_valid_ui_script">
-          var UIscriptGR = new GlideRecord('sys_ui_script');
-          UIscriptGR.get("${jvar_ui_script}");
-      </g:evaluate>
-      <j:if test="${jvar_is_valid_ui_script}">
-      <!--  Creating command lines to load the UI Scripts.
-          Nb: UI Scripts are loaded into the browser cache. We move the date of update files for that the browser always use the most recent version of the files. -->
-          <script language="javascript" src="${UIscriptGR.name}.jsdbx?v=${UIscriptGR.sys_updated_on.getGlideObject().getNumericValue()}" />
+            var UIscriptGR = new GlideRecord('sys_ui_script');
+            UIscriptGR.get("${jvar_ui_script}");
+        </g:evaluate>
+        <j:if test="${jvar_is_valid_ui_script}">
+        <!--  Creating command lines to load the UI Scripts.
+              Nb: UI Scripts are loaded into the browser cache. We move the date of update files for that the browser always use the most recent version of the files. -->
+            <script language="javascript" src="${UIscriptGR.name}.jsdbx?v=${UIscriptGR.sys_updated_on.getGlideObject().getNumericValue()}" />
         </j:if>
     </j:forEach>
 
