@@ -75,6 +75,3 @@ var imageGR = new GlideRecord('db_image');
 imageGR.get(imageId);
 
 gs.print(imageGR.image.getDisplayValue()); // Result is sys_id.iix
-
-// Open the record to see the attachment
-// http://itsm-devpilot.sn.swisscom.com/nav_to.do?uri=incident.do?sys_id=62d56296e1153200f1275d6d51cad402
