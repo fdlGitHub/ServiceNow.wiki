@@ -75,3 +75,10 @@ var imageGR = new GlideRecord('db_image');
 imageGR.get(imageId);
 
 gs.print(imageGR.image.getDisplayValue()); // Result is sys_id.iix
+
+
+
+Decode encoded username:password value
+    GlideStringUtil.base64Decode('username:password')
+Encode username:password value
+    GlideStringUtil.base64Encode('username:password')
