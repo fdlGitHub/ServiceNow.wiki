@@ -82,3 +82,21 @@ Decode encoded username:password value
     GlideStringUtil.base64Decode('username:password')
 Encode username:password value
     GlideStringUtil.base64Encode('username:password')
+
+
+
+
+    var attachmentGSA = new GlideSysAttachment();
+    
+    sysAttachmentGR = new GlideRecord('sys_attachment');
+    sysAttachmentGR.addQuery('table_name', 'x_74897_tkt_tpl_configuration');
+    sysAttachmentGR.addQuery('table_sys_id', 'b42846b0db88030044edd421cf96191f');
+    sysAttachmentGR.orderBy('sys_created_on');
+     sysAttachmentGR.query();
+     if(sysAttachmentGR.next()) {
+	gs.debug(attachmentGSA.getContent(sysAttachmentGR));
+     }
+
+	var streamLoader = new GlideStreamLoader();
+	streamLoader.loadXML(this._reponseBody);
+	
