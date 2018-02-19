@@ -25,7 +25,7 @@ else {
 
 
 
-var client=new XMLHttpRequest();
+                        var client=new XMLHttpRequest();
 			client.open("get", "/api/now/table/sys_properties?sysparm_query=name=scm.easy_solution.url");
 			
 			client.setRequestHeader('Accept', 'application/json');
