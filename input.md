@@ -102,33 +102,4 @@ Encode username:password value
 	
 
 
-
-Populate list collector
-function onChange(control, oldValue, newValue, isLoading) {
-            if (isLoading || newValue == '') {
-                        return;
-            }
-            
-   //Type appropriate comment here, and begin script below
-            if(g_form.hasField('u_notificator')) {
-                        var ga = new GlideAjax("global.SCMeServiceAJAX");
-                        ga.addParam("sysparm_name", "getNotificators");
-                        ga.addParam("sysparm_affected_service", newValue);
-                        ga.getXML(ajaxResponse);
-            }
-            
-            function ajaxResponse(serverResponse) {
-                        // get favorite elements
-                        var notificators = serverResponse.responseXML.getElementsByTagName("notificator");
-                        
-                        var ids = [];
-                        var displayValues = [];
-                        
-                        for(var keyNotificator = 0; keyNotificator < notificators.length; keyNotificator++) {
-                                    ids.push(String(notificators[keyNotificator].getAttribute("value")));
-                                    displayValues.push(String(notificators[keyNotificator].getAttribute("name")));
-                        }
-                        
-                        g_form.setValue('u_notificator', ids.join(','), displayValues.join(','));
-            }
-}
+              
