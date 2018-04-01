@@ -3,42 +3,25 @@ $j($j('[tab_caption="Contact Information"]').find('.row')[2]).css('display', 'no
 
 
 Scheduled import 
-var gdt = new GlideDateTime();
-var date = gdt.getDate();
-
-var morning = new GlideDateTime();
-var evening = new GlideDateTime();
-
-morning.setDisplayValue(date + " 05:00:00");
-evening.setDisplayValue(date + " 22:00:00");
-
-if(gdt.getDayOfWeekLocalTime() == 6 || gdt.getDayOfWeekLocalTime() == 7) {
+    var gdt = new GlideDateTime();
+    var date = gdt.getDate();
+    
+    var morning = new GlideDateTime();
+    var evening = new GlideDateTime();
+    
+    morning.setDisplayValue(date + " 05:00:00");
+    evening.setDisplayValue(date + " 22:00:00");
+    
+    if(gdt.getDayOfWeekLocalTime() == 6 || gdt.getDayOfWeekLocalTime() == 7) {
 	// Week-end
 	answer = false;
-}
-else {
+    }
+    else {
 	if(gdt.compareTo(morning) != 1 ||  evening.compareTo(gdt) != 1) {
 		// Night
 		answer = false;
 	}
-}
-
-
-
-                        var client=new XMLHttpRequest();
-			client.open("get", "/api/now/table/sys_properties?sysparm_query=name=scm.easy_solution.url");
-			
-			client.setRequestHeader('Accept', 'application/json');
-			client.setRequestHeader('Content-Type', 'application/json');
-			client.setRequestHeader('X-UserToken', window.g_ck);
-			
-			client.onreadystatechange = function() { 
-				if (this.readyState == 4 && this.status == 200) {
-					this.response = JSON.parse(this.response);
-					url = this.response.result[0].value;
-				}
-			};
-			client.send();
+    }
 
 
 
