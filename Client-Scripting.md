@@ -1,6 +1,7 @@
 * [Field is present on a form](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-present-on-a-form)
 * [Field is visible on a form](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-visible-on-a-form)
 * [Set reference fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-reference-fields)
+* [Set GlideList fields]()
 * [Get the display value of a reference field](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#get-the-display-value-of-a-reference-field)
 * [Limit number of Client Scripts](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#limit-number-of-client-scripts)
 * [Check eMail entry](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#check-email-entry)
@@ -23,6 +24,11 @@
 To limit client/server communication and keeping a good user experience (prevent performance issue), when you set the value of a reference field, set also the display value.
 
     g_form.setValue('<Field_Name>', <SYS_ID>, <Display_Value>);
+
+***
+## Set GlideList fields
+
+    g_form.setValue('<Field_Name>', '<SYS_ID_1>,<SYS_ID_2>', '<DISPLAY_VALUE_1>,<DISPLAY_VALUE_2>');
 
 ***
 ## Get the display value of a reference field
