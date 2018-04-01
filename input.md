@@ -3,6 +3,7 @@ $j($j('[tab_caption="Contact Information"]').find('.row')[2]).css('display', 'no
 
 
 Scheduled import 
+
     var gdt = new GlideDateTime();
     var date = gdt.getDate();
     
