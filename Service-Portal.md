@@ -16,3 +16,7 @@
         $rootScope.$broadcast("$$uiNotification.dismiss");
         $rootScope.$broadcast("$$uiNotification", newNotifications);
     });
+
+## Get the Scope of an element
+
+    angular.element($(<UNIQUE_IDENTIFIER>)).scope();
