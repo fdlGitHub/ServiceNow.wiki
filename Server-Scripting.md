@@ -133,7 +133,9 @@ Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.
 
 ***
 ## Copy variables from a record to another one
-
+After submitting the form, variables displayed into a record producer are stored into:
+* Questions Answers [question_answer] table for Task [task] (and inherited) tables
+* Variable Ownerships [sc_item_option_mtom] table for Catalog Services tables
 
 ### Task tables
 
@@ -146,9 +148,6 @@ Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.
         questionAnswerGR.table_sys_id = <new_sys_id>;
         questionAnswerGR.insert();
     }
-
-### Service catalog tables
-
 
 ***
 ## Decrypt password
