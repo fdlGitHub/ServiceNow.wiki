@@ -3,8 +3,9 @@
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
 * [Script Include : Multiple Inclusion](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#script-include--multiple-inclusion)
 * [Force an update on record(s)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
-* [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
 * [Checking date against schedule](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#checking-date-against-schedule)
+* [Copy variables from a record to another one](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#copy-variables-from-a-record-to-another-one)
+* [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
 
 ***
 ## Dot-Walking or getRefRecord
@@ -121,6 +122,21 @@ Service Now Documentation : [setForceUpdate](https://developer.servicenow.com/ap
     }
 
 ***
+## Checking date against schedule
+
+Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
+
+    var gdt = new GlideDateTime('2017-11-20 15:00:00');
+    
+    var scheduleGS = new  GlideSchedule('<SYS_ID>');
+    var inSchedule = scheduleGS.isInSchedule(gdt);
+
+***
+## Copy variables from a record to another one
+Copy 
+
+
+***
 ## Decrypt password
 To obtain the clear text value of Password (2 way encrypted) fields, use following script :
 
@@ -138,14 +154,3 @@ Replace <Field_Name> by the password field name whom you want have
     gr.<Field_Name>.getDecryptedValue()
 
 Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
-
-***
-## Checking date against schedule
-
-Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
-
-    var gdt = new GlideDateTime('2017-11-20 15:00:00');
-    
-    var scheduleGS = new  GlideSchedule('<SYS_ID>');
-    var inSchedule = scheduleGS.isInSchedule(gdt);
-
