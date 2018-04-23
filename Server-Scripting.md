@@ -133,7 +133,21 @@ Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.
 
 ***
 ## Copy variables from a record to another one
-Copy 
+
+
+### Task tables
+
+    var questionAnswerGR = new GlideRecord('question_answer');
+    questionAnswerGR.addQuery('table_name', <table_name>);
+    questionAnswerGR.addQuery('table_sys_id', <sys_id>);
+    questionAnswerGR.query();
+    while(questionAnswerGR.next()) {
+        questionAnswerGR.table_name = <new_table_name>;
+        questionAnswerGR.table_sys_id = <new_sys_id>;
+        questionAnswerGR.insert();
+    }
+
+### Service catalog tables
 
 
 ***
