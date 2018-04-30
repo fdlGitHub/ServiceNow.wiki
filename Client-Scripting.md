@@ -1,5 +1,6 @@
 * [Field is present on a form](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-present-on-a-form)
 * [Field is visible on a form](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-visible-on-a-form)
+* [Field is editable on a form](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-editable-on-a-form)
 * [Set reference fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-reference-fields)
 * [Set GlideList fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-glidelist-fields)
 * [Get the display value of a reference field](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#get-the-display-value-of-a-reference-field)
@@ -16,6 +17,12 @@
 ## Field is visible on a form
 
     g_form.isDisplayNone(g_form.getGlideUIElement('<Field_Name>'), g_form.getControl('<Field_Name>'));
+
+
+***
+## Field is editable on a form
+
+    g_form.isEditableField(g_form.getGlideUIElement('<Field_Name>'), g_form.getControl('<Field_Name>'));
 
 
 ***
