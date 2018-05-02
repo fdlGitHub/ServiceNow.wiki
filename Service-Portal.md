@@ -1,5 +1,5 @@
-* [Get the Scope of an element](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-visible-on-a-form)
-* [Remove duplicates into notifications](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-present-on-a-form)
+* [Get the Scope of an element](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#get-the-scope-of-an-element)
+* [Remove duplicates into notifications](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#remove-duplicates-into-notifications)
 
 ## Get the Scope of an element
 
