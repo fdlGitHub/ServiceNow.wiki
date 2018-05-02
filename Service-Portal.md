@@ -1,3 +1,10 @@
+* [Get the Scope of an element](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-visible-on-a-form)
+* [Remove duplicates into notifications](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting/#field-is-present-on-a-form)
+
+## Get the Scope of an element
+
+    angular.element($(<UNIQUE_IDENTIFIER>)).scope();
+
 ## Remove duplicates into notifications
 
     $rootScope.$on("$$uiNotification", function(event, notifications) {
@@ -16,7 +23,3 @@
         $rootScope.$broadcast("$$uiNotification.dismiss");
         $rootScope.$broadcast("$$uiNotification", newNotifications);
     });
-
-## Get the Scope of an element
-
-    angular.element($(<UNIQUE_IDENTIFIER>)).scope();
