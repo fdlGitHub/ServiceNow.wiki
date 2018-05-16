@@ -55,3 +55,39 @@ Encode username:password value
 
 
               
+
+
+
+	setIncidentHistory: function(caseGR, incidentGR) {
+		// Sync Activity Logs
+		var caseHistoryLineGR = '';
+		var incidentHistoryLineGR = '';
+
+		var incidentGHS = new GlideHistorySet(incidentGR.getTableName(), incidentGR.getUniqueValue()); 
+		var incidentHistorySetID = incidentGHS.generate();
+
+		var incidentHistorySetGR = new GlideRecord('sys_history_set');
+		if(incidentHistorySetGR.get('id', incidentHistorySetID)) {
+			incidentHistorySetGR.updates = caseGR.sys_mod_count;
+			incidentHistorySetGR.setWorkflow(false);
+			incidentHistorySetGR.autoSysFields(false);
+			incidentHistorySetGR.update();
+		}
+
+		// Step 1: Delete the current History Line of Incident
+		incidentHistoryLineGR = new GlideRecord('sys_history_line');
+		incidentHistoryLineGR.addQuery('set', incidentHistorySetID);
+		incidentHistoryLineGR.deleteMultiple();
+
+		// Step 2: Copy the History Line of the Case into the History Line of the Incident
+		caseHistoryLineGR = new GlideRecord('sys_history_line');
+		caseHistoryLineGR.addQuery('set.id', caseGR.sys_id);
+		caseHistoryLineGR.addQuery('field', 'comments');
+		caseHistoryLineGR.query();
+		while(caseHistoryLineGR.next()) {
+			caseHistoryLineGR.set = incidentHistorySetID;
+			caseHistoryLineGR.setWorkflow(false);
+			caseHistoryLineGR.autoSysFields(false);
+			caseHistoryLineGR.insert();
+		}
+	},
