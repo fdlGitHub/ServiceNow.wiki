@@ -134,3 +134,9 @@ function openReferenceList(response){
 		reflistOpen(tbl, 'u_template', 'u_ticket_template', 'null', 'false', 'true');
 	}
 }
+
+
+
+// Step 2: Generate the History of the current record (to be able to copy it in the incident)
+// GlideHistorySet not allowed in the Application Scope
+//new GlideHistorySet(current.getTableName(), current.getUniqueValue()).generate();
