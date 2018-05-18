@@ -140,3 +140,8 @@ function openReferenceList(response){
 // Step 2: Generate the History of the current record (to be able to copy it in the incident)
 // GlideHistorySet not allowed in the Application Scope
 //new GlideHistorySet(current.getTableName(), current.getUniqueValue()).generate();
+
+
+
+			g_form.setSectionDisplay('itsmscs', true);
+			g_tabs2Sections.setActive(g_tabs2Sections.findTabIndex('u_scs_op_cat_1'));
