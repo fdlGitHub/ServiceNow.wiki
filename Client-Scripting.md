@@ -4,6 +4,7 @@
 * [Set reference fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-reference-fields)
 * [Set GlideList fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-glidelist-fields)
 * [Get the display value of a reference field](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#get-the-display-value-of-a-reference-field)
+* [Manage annotation into tabs](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#manage-annotation-into-tabs)
 * [Limit number of Client Scripts](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#limit-number-of-client-scripts)
 * [Check eMail entry](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#check-email-entry)
 
@@ -42,6 +43,13 @@ To limit client/server communication and keeping a good user experience (prevent
 
     g_form.getDisplayBox('<Field_Name>').value
 
+
+***
+## Manage annotation into tabs
+To display or hide Annotations present in a tab, use the following syntax:
+
+    // Hide title on a form
+    $j($j('[tab_caption="<TAB_NAME>"]').find('.annotation-wrapper')[<ANNOTATION_INDEX>]).css('display', <Display Value>);
 
 ***
 ## Limit number of Client Scripts
