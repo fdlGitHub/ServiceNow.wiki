@@ -150,6 +150,17 @@ After submitting the form, variables displayed into a record producer are stored
     }
 
 ***
+## Base 64 - Encode/Decode values
+The combo Username and Password can be or need to be encrypted like username:password.
+To encode/decode this syntax, use the following script:
+
+### Decoding
+    GlideStringUtil.base64Decode('<encoded_base64>')
+
+### Encoding
+    GlideStringUtil.base64Encode('<username:password>')
+
+***
 ## Decrypt password
 To obtain the clear text value of Password (2 way encrypted) fields, use following script :
 
