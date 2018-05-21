@@ -25,15 +25,6 @@ Scheduled import
 
 
 
-
-Decode encoded username:password value
-    GlideStringUtil.base64Decode('username:password')
-Encode username:password value
-    GlideStringUtil.base64Encode('username:password')
-
-
-
-
     var attachmentGSA = new GlideSysAttachment();
     
     sysAttachmentGR = new GlideRecord('sys_attachment');
