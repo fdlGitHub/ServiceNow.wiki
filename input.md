@@ -1,7 +1,3 @@
-// Hide title on a form
-$j($j('[tab_caption="Contact Information"]').find('.row')[2]).css('display', 'none');
-
-
 Scheduled import 
 
     var gdt = new GlideDateTime();
