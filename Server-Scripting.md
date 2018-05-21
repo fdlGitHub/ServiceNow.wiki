@@ -5,6 +5,7 @@
 * [Force an update on record(s)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
 * [Checking date against schedule](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#checking-date-against-schedule)
 * [Copy variables from a record to another one](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#copy-variables-from-a-record-to-another-one)
+* [Base 64 - Encode/Decode values](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#base-64---encodedecode-values)
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
 
 ***
