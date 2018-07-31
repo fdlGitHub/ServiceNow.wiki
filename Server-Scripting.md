@@ -7,6 +7,8 @@
 * [Copy variables from a record to another one](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#copy-variables-from-a-record-to-another-one)
 * [Base 64 - Encode/Decode values](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#base-64---encodedecode-values)
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
+* [Move field from Parent table to Child table]
+* [Move field from Child table to Parent table]
 
 ***
 ## Dot-Walking or getRefRecord
@@ -179,3 +181,13 @@ Replace <Field_Name> by the password field name whom you want have
     gr.<Field_Name>.getDecryptedValue()
 
 Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
+
+***
+## Move field from Parent table to Child table
+
+https://www.servicenowguru.com/scripting/promote-field-extended-table-servicenow/
+
+***
+## Move field from Child table to Parent table
+
+https://www.servicenowguru.com/scripting/promote-field-extended-table-servicenow/
