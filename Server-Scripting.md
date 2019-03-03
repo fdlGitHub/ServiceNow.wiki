@@ -1,3 +1,4 @@
+* [Aggregate - addHaving function] (https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#aggreagate---addHaving-function)
 * [Dot-Walking or getRefRecord](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#dot-walking-or-getRefRecord)
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
@@ -9,6 +10,14 @@
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
 * [Move field from Child table to Parent table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-child-table-to-parent-table)
+
+***
+### Aggregate - addHaving function
+
+    var gr = new GlideAggregate('<table_name>');
+    gr.groupBy('<field_name>');
+    gr.addHaving('COUNT', '>', 1);
+    gr.query();
 
 ***
 ## Dot-Walking or getRefRecord
