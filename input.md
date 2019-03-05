@@ -132,3 +132,15 @@ function openReferenceList(response){
 
 			g_form.setSectionDisplay('itsmscs', true);
 			g_tabs2Sections.setActive(g_tabs2Sections.findTabIndex('u_scs_op_cat_1'));
+
+
+    var emailDiag = new global.EmailDiagnosticsV2();
+    gs.print('isSendingOperational: ' + emailDiag.isSendingOperational());
+    gs.print('isReceivingOperational: ' + emailDiag.isReceivingOperational());
+    gs.print('emailReaderLastRun: ' + emailDiag.emailReaderLastRun);
+    gs.print('smtpSenderLastRun: ' + emailDiag.smtpSenderLastRun);
+    gs.print('receivingEnabled: ' + emailDiag.receivingEnabled); 
+    gs.print('sendingEnabled: ' + emailDiag.sendingEnabled);
+    gs.print('lastReceived: ' + emailDiag.lastReceived);
+    gs.print('lastSent: ' + emailDiag.lastSent);
+    gs.print('getSendReadyCount: ' + emailDiag.getSendReadyCount());
