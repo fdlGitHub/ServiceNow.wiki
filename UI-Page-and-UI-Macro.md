@@ -97,12 +97,12 @@ Add the following line at the begining of the UI Page to import the ServiceNow A
 
 #### Jakarta / Kingston / London / Madrid
     <!-- importing angular framework from the SN system -->
-    Jakarta :  <g:requires name="scripts/angular_includes_1.5.11.js" includes="true" />
+    <g:requires name="scripts/angular_includes_1.5.11.js" includes="true" />
 
 
 #### Helsinki / Istanbul
     <!-- importing angular framework from the SN system -->
-    Helsinki / Istanbul : <g:requires name="scripts/angular_includes_1.4.js" includes="true" />
+    <g:requires name="scripts/angular_includes_1.4.js" includes="true" />
 
 
 Formatter -> Get current record
