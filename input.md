@@ -144,3 +144,16 @@ function openReferenceList(response){
     gs.print('lastReceived: ' + emailDiag.lastReceived);
     gs.print('lastSent: ' + emailDiag.lastSent);
     gs.print('getSendReadyCount: ' + emailDiag.getSendReadyCount());
+
+
+		var ldapDiag = new GlideLDAPDiagnostics(ldap_id);
+		return ldapDiag.loadDiagnostics();
+    var ldap_id = "${RP.getWindowProperties().get('ldap_server_id')}";
+    var json = eval("(" + answer + ")");
+
+    var lastMessage = json['glide.ldap.listener' + '-' + ldap_id];
+    var activeStatus = json['glide.ldap.listener' + '-' + ldap_id + '.active'];
+    var shutdownPending = json['glide.ldap.listener' + '-' + ldap_id + '.shutdown_pending'];
+    var starting = json['glide.ldap.listener' + '-' + ldap_id + '.starting'];
+    var lastChange = json['glide.ldap.listener' + '-' + ldap_id + '.last_change'];
+    var lastError = json['glide.ldap.listener' + '-' + ldap_id + '.last_error'];
