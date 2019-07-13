@@ -2,6 +2,7 @@
 * [Dot-Walking or getRefRecord](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#dot-walking-or-getRefRecord)
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
+* [Check catalog visibility]()
 * [Script Include : Multiple Inclusion](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#script-include--multiple-inclusion)
 * [Force an update on record(s)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
 * [Checking date against schedule](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#checking-date-against-schedule)
@@ -68,6 +69,13 @@ Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.
     // Go back to the previous user
     gs.getSession().impersonate(currentUser);
 
+
+***
+## Check catalog visibility
+To check visibility (user criteria) of categories and catalog items
+
+    GlideappCategory.get(CATEGORY_SYS_ID).canView()
+    GlideappCatalogItem.get(CAT_ITEM_SYS_ID).canView()
 
 ***
 ## Script Include : Multiple Inclusion
