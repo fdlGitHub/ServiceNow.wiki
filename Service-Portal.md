@@ -26,6 +26,6 @@
     });
 
 ## JS Library
-Libraries and Version available with the **Madrid** Release
-> * [GoJS 1.7.22](https://gojs.net/)
-> * [Highstock 6.1.0](https://www.highcharts.com/)
+#### Madrid
+  > * [GoJS 1.7.22](https://gojs.net/)
+  > * [Highstock 6.1.0](https://www.highcharts.com/)
