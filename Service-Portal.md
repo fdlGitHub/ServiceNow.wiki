@@ -26,5 +26,6 @@
     });
 
 ## JS Library
+* Madrid Release
 * [GoJS 1.7.22](https://gojs.net/)
 * [Highstock 6.1.0](https://www.highcharts.com/)
