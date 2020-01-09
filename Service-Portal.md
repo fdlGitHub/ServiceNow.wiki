@@ -1,5 +1,6 @@
 * [Get the Scope of an element](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#get-the-scope-of-an-element)
 * [Remove duplicates into notifications](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#remove-duplicates-into-notifications)
+* [JS Library](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#js-library)
 
 ## Get the Scope of an element
 
@@ -23,3 +24,6 @@
         $rootScope.$broadcast("$$uiNotification.dismiss");
         $rootScope.$broadcast("$$uiNotification", newNotifications);
     });
+
+## JS Library
+* [Highstock 6.1.0](https://www.highcharts.com/)
