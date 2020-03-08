@@ -26,6 +26,10 @@
     });
 
 ## JS Libraries
+#### New-York
+  > * [GoJS 1.7.22](https://gojs.net/)
+  > * [Highstock 6.1.3](https://www.highcharts.com/)
+
 #### Madrid
   > * [GoJS 1.7.22](https://gojs.net/)
   > * [Highstock 6.1.0](https://www.highcharts.com/)
