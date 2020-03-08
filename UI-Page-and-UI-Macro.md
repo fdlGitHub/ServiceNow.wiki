@@ -95,7 +95,7 @@ Style Sheets could be loaded in the same time than the UI Page or the UI Macro.
 ## Import AngularJS into a UI Page
 Add the following line at the begining of the UI Page to import the ServiceNow AngularJS framework.
 
-#### Jakarta / Kingston / London / Madrid / New-York
+#### Jakarta / Kingston / London / Madrid / New-York / Orlando
     <!-- importing angular framework from the SN system -->
     <g:requires name="scripts/angular_includes_1.5.11.js" includes="true" />
 
