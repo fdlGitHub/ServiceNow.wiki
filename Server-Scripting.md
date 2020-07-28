@@ -9,6 +9,7 @@
 * [Copy variables from a record to another one](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#copy-variables-from-a-record-to-another-one)
 * [Base 64 - Encode/Decode values](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#base-64---encodedecode-values)
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
+DEPRECEATED
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
 * [Move field from Child table to Parent table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-child-table-to-parent-table)
 
@@ -199,9 +200,10 @@ Replace <Field_Name> by the password field name whom you want have
 
 Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
 
+DEPRECEATED
 ***
 ## Move field from Parent table to Child table
-**Be careful:** Method not documented by ServiceNow, so not supported !
+**Be careful:** Method not documented by ServiceNow, so not supported! **NO LONGER USABLE SINCE LONDON**
 
     GlideDBUtil.promoteColumn('cmdb_ci', 'cmdb_ci_service', 'u_yourfield', false);
 
@@ -209,7 +211,7 @@ Documentation: [Moving a column from a parent table to an extended table](https:
 
 ***
 ## Move field from Child table to Parent table
-**Be careful:** Method not documented by ServiceNow, so not supported !
+**Be careful:** Method not documented by ServiceNow, so not supported! **NO LONGER USABLE SINCE LONDON**
 
     GlideDBUtil.promoteColumn('cmdb_ci_service', 'cmdb_ci', 'u_yourfield', true);
 
