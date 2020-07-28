@@ -9,6 +9,7 @@
 * [Copy variables from a record to another one](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#copy-variables-from-a-record-to-another-one)
 * [Base 64 - Encode/Decode values](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#base-64---encodedecode-values)
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
+
 DEPRECEATED
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
 * [Move field from Child table to Parent table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-child-table-to-parent-table)
