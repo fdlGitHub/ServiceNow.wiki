@@ -201,7 +201,8 @@ Replace <Field_Name> by the password field name whom you want have
 
 Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
 
-DEPRECEATED
+
+# DEPRECEATED
 ***
 ## Move field from Parent table to Child table
 **Be careful:** Method not documented by ServiceNow, so not supported! **NO LONGER USABLE SINCE LONDON**
