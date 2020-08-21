@@ -210,6 +210,7 @@ Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com
     GlideDBUtil.promoteColumn('cmdb_ci', 'cmdb_ci_service', 'u_yourfield', false);
 
 Documentation: [Moving a column from a parent table to an extended table](https://www.servicenowguru.com/scripting/promote-field-extended-table-servicenow/)
+Documentation: [Move a field from a child to a parent table does not work with promoteColumn()](https://hi.service-now.com/kb_view.do?sysparm_article=KB0743116)
 
 ***
 ## Move field from Child table to Parent table
@@ -218,3 +219,4 @@ Documentation: [Moving a column from a parent table to an extended table](https:
     GlideDBUtil.promoteColumn('cmdb_ci_service', 'cmdb_ci', 'u_yourfield', true);
 
 Documentation: [Promote a Field from an Extended Table in ServiceNow](https://www.servicenowguru.com/scripting/promote-field-extended-table-servicenow/)
+Documentation: [Move a field from a child to a parent table does not work with promoteColumn()](https://hi.service-now.com/kb_view.do?sysparm_article=KB0743116)
