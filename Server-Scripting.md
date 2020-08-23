@@ -9,6 +9,7 @@
 * [Copy variables from a record to another one](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#copy-variables-from-a-record-to-another-one)
 * [Base 64 - Encode/Decode values](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#base-64---encodedecode-values)
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
+* [URL - Use another field as sys_id](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#url---use-another-field-as-sys_id)
 
 DEPRECEATED
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
@@ -200,6 +201,11 @@ Replace <Field_Name> by the password field name whom you want have
     gr.<Field_Name>.getDecryptedValue()
 
 Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
+
+## URL - Use another field as sys_id
+By using the sysparm_refkey parameter into a URL, you can open the form of a record by using another key than the sys_id
+
+    https://instancename.service-now.com/sys_dictionary.do?sys_id=assignmentgroup&sysparm_refkey=element
 
 
 # DEPRECEATED
