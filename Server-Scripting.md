@@ -36,13 +36,13 @@ In the following example, current is a record of the Incident table
     gs.log('eMail address : ' + callerGR.email); // Instead of current.caller_id.email
     gs.log('eMail address : ' + callerGR.vip); // Instead of current.caller_id.vip
 
-Service Now Documentation : [getRefRecord()](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideElementGetRefRecord)
+ServiceNow Documentation : [getRefRecord()](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideElementGetRefRecord)
 
 ***
 ## Evaluate a script
 The method **eval(<STRING_TO_BE_EVALUATED>)** is deprecated. It was replaced by the GlideScopedEvaluator object.
 
-Service Now Documentation : [GlideScopedEvaluator](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideEvaluatorEvaluateScript_GlideRecord_String_Object)
+ServiceNow Documentation : [GlideScopedEvaluator](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideEvaluatorEvaluateScript_GlideRecord_String_Object)
 
 ### Example :
     var answer = '';
@@ -133,7 +133,7 @@ You can update records (run Business Rules) without updating a field. To do it, 
 
 **Available only in the Global scope.**
 
-Service Now Documentation : [setForceUpdate](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_GlideRecord-setForceUpdate_Boolean)
+ServiceNow Documentation : [setForceUpdate](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_GlideRecord-setForceUpdate_Boolean)
 
     // Replace <TABLE_NAME> by the name of a table (e.g : incident)
     var tableGR = new GlideRecord('<TABLE_NAME>');
@@ -147,7 +147,7 @@ Service Now Documentation : [setForceUpdate](https://developer.servicenow.com/ap
 ***
 ## Checking date against schedule
 
-Service Now Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
+ServiceNow Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
 
     var gdt = new GlideDateTime('2017-11-20 15:00:00');
     
@@ -192,7 +192,7 @@ To obtain the clear text value of Password (2 way encrypted) fields, use followi
     var Encrypter = new GlideEncrypter();  
     Encrypter.decrypt(<Encrypted value>);
 
-Service Now Documentation : [GlideEncrypterAPI](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=GlideEncrypterAPI)
+ServiceNow Documentation : [GlideEncrypterAPI](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=GlideEncrypterAPI)
 
 ### Application Scope
 
@@ -200,7 +200,7 @@ Replace <Field_Name> by the password field name whom you want have
 
     gr.<Field_Name>.getDecryptedValue()
 
-Service Now Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
+ServiceNow Documentation : [GetDecryptedValue](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=SGE-getDecryptedValue)
 
 ## URL - Use another field as sys_id
 By using the sysparm_refkey parameter into a URL, you can open the form of a record by using another key than the sys_id
@@ -216,7 +216,8 @@ By using the sysparm_refkey parameter into a URL, you can open the form of a rec
     GlideDBUtil.promoteColumn('cmdb_ci', 'cmdb_ci_service', 'u_yourfield', false);
 
 Documentation: [Moving a column from a parent table to an extended table](https://www.servicenowguru.com/scripting/promote-field-extended-table-servicenow/)
-Documentation: [Move a field from a child to a parent table does not work with promoteColumn()](https://hi.service-now.com/kb_view.do?sysparm_article=KB0743116)
+
+ServiceNow Documentation: [Move a field from a child to a parent table does not work with promoteColumn()](https://hi.service-now.com/kb_view.do?sysparm_article=KB0743116)
 
 ***
 ## Move field from Child table to Parent table
@@ -225,4 +226,5 @@ Documentation: [Move a field from a child to a parent table does not work with p
     GlideDBUtil.promoteColumn('cmdb_ci_service', 'cmdb_ci', 'u_yourfield', true);
 
 Documentation: [Promote a Field from an Extended Table in ServiceNow](https://www.servicenowguru.com/scripting/promote-field-extended-table-servicenow/)
-Documentation: [Move a field from a child to a parent table does not work with promoteColumn()](https://hi.service-now.com/kb_view.do?sysparm_article=KB0743116)
+
+ServiceNow Documentation: [Move a field from a child to a parent table does not work with promoteColumn()](https://hi.service-now.com/kb_view.do?sysparm_article=KB0743116)
