@@ -36,12 +36,6 @@ Scheduled import
 	gs.debug(attachmentGSA.getContent(sysAttachmentGR));
      }
 
-	var streamLoader = new GlideStreamLoader();
-	streamLoader.loadXML(this._reponseBody);
-	
-
-
-              
 
 
 
@@ -82,45 +76,46 @@ Scheduled import
 
 
 
-function onChange(control, oldValue, newValue, isLoading, isTemplate) {
-   if (isLoading || newValue === '') {
-      return;
-   }
+    function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+        if (isLoading || newValue === '') {
+            return;
+        }
 	
 	//Avoid reopening pop up when the affected service is set by the template functionality
-   if (g_form.getValue('u_template') != ''){
-	   return;
-   }
+        if (g_form.getValue('u_template') != ''){
+	    return;
+        }
 	
-   // Give time to the Client Script: '(SCM) Set Account & Scratchpad' to finish ('Order' only controls the start order)
-	window.setTimeout(checkIfAnyTemplateAvailable, 1000);	
-}
+        // Give time to the Client Script: '(SCM) Set Account & Scratchpad' to finish ('Order' only controls the start order)
+	    window.setTimeout(checkIfAnyTemplateAvailable, 1000);	
+    }
 
-function checkIfAnyTemplateAvailable(){
+
+    function checkIfAnyTemplateAvailable(){
 	//Check if there is any template available
-   var ga = new GlideAjax('global.GlideTemplateAJAX');
-   ga.addParam('sysparm_name', 'getIfTemplatesAvailable');
-   ga.addParam('sysparm_account', g_form.getValue('account'));
-   ga.addParam('sysparm_u_affected_service', g_form.getValue('u_affected_service'));
-   ga.addParam('sysparm_category', g_form.getValue('category'));
-   ga.addParam('sysparm_subcategory', g_form.getValue('subcategory'));
-   ga.getXML(openReferenceList);
-}
+        var ga = new GlideAjax('global.GlideTemplateAJAX');
+        ga.addParam('sysparm_name', 'getIfTemplatesAvailable');
+        ga.addParam('sysparm_account', g_form.getValue('account'));
+        ga.addParam('sysparm_u_affected_service', g_form.getValue('u_affected_service'));
+        ga.addParam('sysparm_category', g_form.getValue('category'));
+        ga.addParam('sysparm_subcategory', g_form.getValue('subcategory'));
+        ga.getXML(openReferenceList);
+    }
 
 
-function openReferenceList(response){
-	var answer = response.responseXML.documentElement.getAttribute("answer");
-	if (answer != '0'){
-		//Open reference list
-		var tbl = g_form.getTableName() + '.u_template';
-		var tblDisp = 'sys_display.' + tbl;
-		var e = gel(tblDisp);
-		if (!e.ac){
-			new AJAXReferenceCompleter(e, tbl, 'null', 'true');
-		}
-		reflistOpen(tbl, 'u_template', 'u_ticket_template', 'null', 'false', 'true');
-	}
-}
+    function openReferenceList(response){
+        var answer = response.responseXML.documentElement.getAttribute("answer");
+        if (answer != '0'){
+            //Open reference list
+            var tbl = g_form.getTableName() + '.u_template';
+            var tblDisp = 'sys_display.' + tbl;
+            var e = gel(tblDisp);
+            if (!e.ac){
+                new AJAXReferenceCompleter(e, tbl, 'null', 'true');
+            }
+            reflistOpen(tbl, 'u_template', 'u_ticket_template', 'null', 'false', 'true');
+        }
+    }
 
 
 
