@@ -2,10 +2,12 @@
 * [Remove duplicates into notifications](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#remove-duplicates-into-notifications)
 * [JS Libraries](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#js-libraries)
 
+***
 ## Get the Scope of an element
 
     angular.element($(<UNIQUE_IDENTIFIER>)).scope();
 
+***
 ## Remove duplicates into notifications
 
     $rootScope.$on("$$uiNotification", function(event, notifications) {
@@ -25,6 +27,7 @@
         $rootScope.$broadcast("$$uiNotification", newNotifications);
     });
 
+***
 ## JS Libraries
 ### GoJS
 #### London / Madrid / New-York / Orlando / Paris
