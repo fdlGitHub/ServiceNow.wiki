@@ -127,6 +127,27 @@ You are now able to declare the main Script Include with two first Script Includ
     });
 
 
+It can be write as well like this:
+
+    var mainScriptInclude = Class.create();
+    mainScriptInclude.prototype = Object.extendsObject(scriptLog, {});
+    mainScriptInclude.prototype = Object.extendsObject(scriptLog, mainScriptInclude.prototype);
+    // mainScriptInclude have now methods of scriptLog and scriptUtil as local methods
+    // Extend again the mainScriptInclude by adding other methods
+    mainScriptInclude.prototype = Object.extendsObject(mainScriptInclude, {
+        initialize: function() {
+            gs.info('scriptLog method said : ' + this.enableDebug(true); // Result : true
+            gs.info('scriptUtil method said : ' + this._isUtil()); // Result : false
+        },
+        
+        process: function() {
+            gs.info('Processing...');
+        },
+        
+        type: 'mainScriptInclude'
+    });
+
+
 ***
 ## Force an update on record(s)
 
