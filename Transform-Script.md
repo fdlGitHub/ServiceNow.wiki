@@ -28,3 +28,10 @@ A specific action can be done for only inserted or updated records. For that we 
     else if(source.getValue("sys_import_state") === 'updated') {
         // do an action on updated records
     }
+
+***
+## onBefore transform
+
+    if(action == "update") {
+        ignore = true;
+    }
