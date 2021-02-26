@@ -65,13 +65,20 @@ ServiceNow Documentation : [GlideScopedEvaluator](https://developer.servicenow.c
 
     var currentUser = gs.getUserID();
     
-    // Replace <USER_SYS_ID> with the sys_id of the user you would like to impersonate
-    gs.getSession().impersonate('<USER_SYS_ID>');
-    
-    // Do something
-    
-    // Go back to the previous user
-    gs.getSession().impersonate(currentUser);
+    try {
+        // Replace <USER_SYS_ID> with the sys_id of the user you would like to impersonate
+        gs.getSession().impersonate('<USER_SYS_ID>');
+        
+        // Do something
+        
+    }
+    catch(ex) {
+        gs.print(ex);
+    }
+    finally {
+        // Go back to the previous user
+        gs.getSession().impersonate(currentUser);
+    }
 
 
 ***
