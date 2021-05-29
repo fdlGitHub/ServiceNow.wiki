@@ -11,6 +11,8 @@
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
 * [URL - Use another field as sys_id](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#url---use-another-field-as-sys_id)
 * [Import XML file](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#import-xml-file)
+* [Get node info](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-node-info)
+* [Get Java version](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-java-version)
 
 DEPRECEATED
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
@@ -244,6 +246,22 @@ By using the sysparm_refkey parameter into a URL, you can open the form of a rec
 
 	var streamLoader = new GlideStreamLoader();
 	streamLoader.loadXML('<xml><unload format></unload format>');
+
+
+***
+## Get node info
+**Be careful:** Method not documented by ServiceNow, so not supported!
+
+	GlideProperties.get("glide.cluster.node_name") => name of the node
+	gs.getNodeID() => sys_id of the node
+	gs.getSystemID() => server:node name
+
+
+***
+## Get Java version
+**Be careful:** Method not documented by ServiceNow, so not supported!
+
+	gs.getJavaVersion()
 
 
 # DEPRECEATED
