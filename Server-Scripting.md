@@ -2,6 +2,7 @@
 * [Dot-Walking or getRefRecord](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#dot-walking-or-getRefRecord)
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
+* [Check if user is impersonating](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
 * [Check catalog visibility](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#check-catalog-visibility)
 * [Script Include : Multiple Inclusion](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#script-include--multiple-inclusion)
 * [Force an update on record(s)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
@@ -80,6 +81,14 @@ ServiceNow Documentation : [GlideScopedEvaluator](https://developer.servicenow.c
     finally {
         // Go back to the previous user
         gs.getSession().impersonate(currentUser);
+    }
+
+
+***
+## Check if user is impersonating
+
+    if (gs.getImpersonatingUserName() !== gs.getUserName() && gs.getImpersonatingUserName() !== null) {
+        // Impersonate in progress, gs.hasRole('impersonator') is returning false
     }
 
 
