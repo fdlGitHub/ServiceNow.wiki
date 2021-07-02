@@ -14,6 +14,7 @@
 * [Import XML file](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#import-xml-file)
 * [Get node info](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-node-info)
 * [Get Java version](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-java-version)
+* [Database Aliases](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#database-aliases)
 
 DEPRECEATED
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
@@ -271,6 +272,11 @@ By using the sysparm_refkey parameter into a URL, you can open the form of a rec
 **Be careful:** Method not documented by ServiceNow, so not supported!
 
 	gs.getJavaVersion()
+
+***
+## Database Aliases
+Database aliases are stored into sys_storage_table_alias for tables
+Database aliases are stored into sys_storage_alias for fields
 
 
 # DEPRECEATED
