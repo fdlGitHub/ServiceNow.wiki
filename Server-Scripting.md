@@ -275,8 +275,8 @@ By using the sysparm_refkey parameter into a URL, you can open the form of a rec
 
 ***
 ## Database Aliases
-Database aliases are stored into sys_storage_table_alias for tables
-Database aliases are stored into sys_storage_alias for fields
+Database aliases are stored into sys_storage_table_alias for tables.
+Database aliases are stored into sys_storage_alias for fields.
 
 
 # DEPRECEATED
