@@ -1,3 +1,7 @@
+System Property
+
+    gs.setProperty('property_name', property_value);
+
 Scheduled import 
 
     var gdt = new GlideDateTime();
