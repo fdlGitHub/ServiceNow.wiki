@@ -31,11 +31,14 @@
 ## JS Libraries
 ### GoJS
 /scripts/libs/gojs/1.7/gojs.js
-#### London / Madrid / New-York / Orlando / Paris / Quebec
+#### London / Madrid / New-York / Orlando / Paris / Quebec / Rome
   > * [GoJS 1.7.22](https://gojs.net/)
 
 ### Highstock
 /scripts/glide-highcharts.js
+#### Rome
+  > * [Highstock 8.2.2](https://www.highcharts.com/)
+
 #### Paris / Quebec
   > * [Highstock 8.0.4](https://www.highcharts.com/)
 
