@@ -2,6 +2,13 @@ System Property
 
     gs.setProperty('property_name', property_value);
 
+
+Cache Manager
+
+    GlideCacheManager.get('syscache_sys_certificate', 'sys_certificate_cache_key'));
+    GlideCacheManager.flush("syscache_sys_certificate");
+
+
 Scheduled import 
 
     var gdt = new GlideDateTime();
