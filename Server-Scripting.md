@@ -11,6 +11,7 @@
 * [Base 64 - Encode/Decode values](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#base-64---encodedecode-values)
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
 * [URL - Use another field as sys_id](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#url---use-another-field-as-sys_id)
+* [URL - Open JSON view](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#url---open-json-view)
 * [Import XML file](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#import-xml-file)
 * [Get node info](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-node-info)
 * [Get Java version](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-java-version)
@@ -247,8 +248,13 @@ ServiceNow Documentation : [GetDecryptedValue](https://developer.servicenow.com/
 ## URL - Use another field as sys_id
 By using the sysparm_refkey parameter into a URL, you can open the form of a record by using another key than the sys_id
 
-    https://instancename.service-now.com/sys_dictionary.do?sys_id=assignmentgroup&sysparm_refkey=element
+    https://instancename.service-now.com/sys_dictionary.do?sys_id=assignmentgroup&sysref_key=element
 
+***
+## URL - Open JSON view
+By using the specified URL, you can open the JSON view
+
+    https://instancename.service-now.com/TABLE_NAME.do?sysparm_sys_id=SYS_ID&sysparm_target=u_response_body&sysparm_action=getRecordColumn&JSONv2=
 
 ***
 ## Import XML file
