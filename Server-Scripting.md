@@ -12,6 +12,7 @@
 * [Decrypt password](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#decrypt-password)
 * [URL - Use another field as sys_id](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#url---use-another-field-as-sys_id)
 * [URL - Open JSON view](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#url---open-json-view)
+* [Force a Scheduled Job to run on a node](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#force-a-scheduled-job-to-run-on-a-node)
 * [Import XML file](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#import-xml-file)
 * [Get node info](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-node-info)
 * [Get Java version](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-java-version)
@@ -255,6 +256,14 @@ By using the sysparm_refkey parameter into a URL, you can open the form of a rec
 By using the specified URL, you can open the JSON view
 
     https://instancename.service-now.com/TABLE_NAME.do?sysparm_sys_id=SYS_ID&sysparm_target=u_response_body&sysparm_action=getRecordColumn&JSONv2=
+
+***
+## Force a Scheduled Job to run on a node
+
+    var triggerGR = new GlideRecord('sys_trigger');
+    triggerGR.get('TRIGGER_SYS_ID');
+    triggerGR.system_id = 'SERVER_NAME_NODE_NAME';
+    triggerGR.update();
 
 ***
 ## Import XML file
