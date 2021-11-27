@@ -1,5 +1,6 @@
 * [Aggregate - addHaving function](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#aggregate---addhaving-function)
 * [Dot-Walking or getRefRecord](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#dot-walking-or-getRefRecord)
+* [Large Query - Chunk result](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#large-table---chuck-result)
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
 * [Check if user is impersonating](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#check-if-user-is-impersonating)
@@ -23,7 +24,7 @@ DEPRECEATED
 * [Move field from Child table to Parent table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-child-table-to-parent-table)
 
 ***
-### Aggregate - addHaving function
+## Aggregate - addHaving function
 
     var gr = new GlideAggregate('<table_name>');
     gr.groupBy('<field_name>');
@@ -43,15 +44,43 @@ In the following example, current is a record of the Incident table
     gs.log('eMail address : ' + callerGR.email); // Instead of current.caller_id.email
     gs.log('eMail address : ' + callerGR.vip); // Instead of current.caller_id.vip
 
-ServiceNow Documentation : [getRefRecord()](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideElementGetRefRecord)
+ServiceNow Documentation : [getRefRecord()](https://developer.servicenow.com/app.do#!/api_doc?v=rome&id=r_ScopedGlideElementGetRefRecord)
+
+***
+## Large Query - Chunk result
+
+    var gr = new GlideRecord(<TABLE_NAME>);
+    // gr.query(); // This statement should never be used here while using the chunker. It's the chunker itself that will do it
+    var chunkGR = chunker(gr, 100, false);
+    while(chunkGR()) {
+        while(gr.next()) {
+            // Do something
+        }
+    }
+    
+    function chunker(gr, size, isDeleting) {
+        var window_start = 0;
+        var window_size = size;
+        var chunkyGR = gr;
+        return nextChunk;
+        
+        function nextChunk() {
+            gr.chooseWindow(window_start, window_start + window_size);
+            gr.query();
+            var has_next = (window_start < gr.getRowCount());
+            if(!isDeleting) {
+                window_start += window_size;
+            }
+            return has_next;
+        }
+    }
 
 ***
 ## Evaluate a script
 The method **eval(<STRING_TO_BE_EVALUATED>)** is deprecated. It was replaced by the GlideScopedEvaluator object.
 
-ServiceNow Documentation : [GlideScopedEvaluator](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideEvaluatorEvaluateScript_GlideRecord_String_Object)
+ServiceNow Documentation : [GlideScopedEvaluator](https://developer.servicenow.com/app.do#!/api_doc?v=rome&id=r_ScopedGlideEvaluatorEvaluateScript_GlideRecord_String_Object)
 
-### Example :
     var answer = '';
     var evaluator = new GlideScopedEvaluator();
     
@@ -152,7 +181,7 @@ It can be write as well like this:
 
     var mainScriptInclude = Class.create();
     mainScriptInclude.prototype = Object.extendsObject(scriptLog, {});
-    mainScriptInclude.prototype = Object.extendsObject(scriptLog, mainScriptInclude.prototype);
+    mainScriptInclude.prototype = Object.extendsObject(scriptUtil, mainScriptInclude.prototype);
     // mainScriptInclude have now methods of scriptLog and scriptUtil as local methods
     // Extend again the mainScriptInclude by adding other methods
     mainScriptInclude.prototype = Object.extendsObject(mainScriptInclude, {
@@ -176,7 +205,7 @@ You can update records (run Business Rules) without updating a field. To do it, 
 
 **Available only in the Global scope.**
 
-ServiceNow Documentation : [setForceUpdate](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_GlideRecord-setForceUpdate_Boolean)
+ServiceNow Documentation : [setForceUpdate](https://developer.servicenow.com/app.do#!/api_doc?v=rome&id=r_GlideRecord-setForceUpdate_Boolean)
 
     // Replace <TABLE_NAME> by the name of a table (e.g : incident)
     var tableGR = new GlideRecord('<TABLE_NAME>');
@@ -190,7 +219,7 @@ ServiceNow Documentation : [setForceUpdate](https://developer.servicenow.com/app
 ***
 ## Checking date against schedule
 
-ServiceNow Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=kingston&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
+ServiceNow Documentation : [IsInSchedule](https://developer.servicenow.com/app.do#!/api_doc?v=rome&id=r_ScopedGlideScheduleIsInSchedule_GlideDateTime)
 
     var gdt = new GlideDateTime('2017-11-20 15:00:00');
     
@@ -259,6 +288,8 @@ By using the specified URL, you can open the JSON view
 
 ***
 ## Force a Scheduled Job to run on a node
+**Be careful:** Once the job is finished, the system will create, based on the Scheduled Job Definition, a new "Today's Scheduled Job" (sys_trigger) and will keep it assigned to the node.
+To make sure that this job will not get stuck at some point (node offline, clone not cleaning properly the job, ...), don't forget to clear the `system_id` field.
 
     var triggerGR = new GlideRecord('sys_trigger');
     triggerGR.get('TRIGGER_SYS_ID');
