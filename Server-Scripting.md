@@ -1,6 +1,6 @@
 * [Aggregate - addHaving function](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#aggregate---addhaving-function)
 * [Dot-Walking or getRefRecord](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#dot-walking-or-getRefRecord)
-* [Large Query - Chunk result](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#large-table---chunk-result)
+* [Large Query - Chunk result](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#large-query---chunk-result)
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
 * [Check if user is impersonating](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#check-if-user-is-impersonating)
