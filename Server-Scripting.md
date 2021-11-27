@@ -69,6 +69,7 @@ ServiceNow Documentation : [getRefRecord()](https://developer.servicenow.com/app
             gr.chooseWindow(window_start, window_start + window_size - 1);
             gr.query();
             var has_next = (window_start < gr.getRowCount());
+            // When we are doing a delete action, we don't need to increase the window_start
             if(!isDeleting) {
                 window_start += window_size;
             }
