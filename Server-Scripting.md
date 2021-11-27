@@ -65,7 +65,8 @@ ServiceNow Documentation : [getRefRecord()](https://developer.servicenow.com/app
         return nextChunk;
         
         function nextChunk() {
-            gr.chooseWindow(window_start, window_start + window_size);
+            // Example: if window_start = 0 and window_size = 100, we need to remove 1 record to ensure that we are taking 100 tickets (0 to 99), else, we will take 101 tickets (0 to 100) and the 100 one will be take two times
+            gr.chooseWindow(window_start, window_start + window_size - 1);
             gr.query();
             var has_next = (window_start < gr.getRowCount());
             if(!isDeleting) {
