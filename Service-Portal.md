@@ -7,8 +7,8 @@
 ## Pages and Widgets visibility limitation
 By default, pages and widgets are accessible depending on the role assigned on them. There 2 plugins, uninstalled by default, that can allow administrators to have an advanced configuration.
 
-    Service Portal
-    Service Portal
+    Service Portal - Restricted Pages (com.glide.service-portal.pages.restricted)
+    Service Portal User Criteria Support (com.glide.service-portal.user-criteria)
 
 ***
 ## Get the Scope of an element
