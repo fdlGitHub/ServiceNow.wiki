@@ -1,11 +1,11 @@
-* [Pages and Widgets visibility limitation](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#pages-and-widgets-visibility-limitation)
+* [Pages visibility limitation](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#pages-visibility-limitation)
 * [Get the Scope of an element](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#get-the-scope-of-an-element)
 * [Remove duplicates into notifications](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#remove-duplicates-into-notifications)
 * [JS Libraries](https://github.com/fdlGitHub/ServiceNow/wiki/Service-Portal#js-libraries)
 
 ***
-## Pages and Widgets visibility limitation
-By default, pages and widgets are accessible depending on the role assigned on them. There 2 plugins, uninstalled by default, that can allow administrators to have an advanced configuration.
+## Pages visibility limitation
+By default, pages are accessible depending on the role assigned on them. There 2 plugins, uninstalled by default, that can allow administrators to have an advanced configuration.
 
     Service Portal - Restricted Pages (com.glide.service-portal.pages.restricted)
     Service Portal User Criteria Support (com.glide.service-portal.user-criteria)
