@@ -5,6 +5,7 @@
 * [Set GlideList fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-glidelist-fields)
 * [Get the display value of a reference field](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#get-the-display-value-of-a-reference-field)
 * [Manage annotation into tabs](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#manage-annotation-into-tabs)
+* [g_scratchpad or how to limit communications Client/Server](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#g_scratchpad-or-how-to-limit-communications-client---server)
 * [Limit number of Client Scripts](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#limit-number-of-client-scripts)
 * [Check eMail entry](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#check-email-entry)
 
@@ -50,6 +51,35 @@ To display or hide Annotations present in a tab, use the following syntax:
 
     // Hide title on a form
     $j($j('[tab_caption="<TAB_NAME>"]').find('.annotation-wrapper')[<ANNOTATION_INDEX>]).css('display', <Display Value>);
+
+***
+## g_scratchpad or how to limit communications Client/Server
+g_scratchpad is a pre-defined object shared from the server to the client inform context, in order to transfer data without having to perform AJAX call once the client form is loaded
+
+#### Define Business Rule
+In a Business Rule set as `Advanced`, select `display` as `When` this Business Rule should run.
+
+    (function executeRule(current, previous /*null when async*/) {
+        
+        g_scratchpad.my_field_name = {
+            'value': current.getValue('my_field_name');
+            'display_value': current.getDisplayValue('my_field_name');
+        }
+        
+        g_scratchpad.isMemberOfGroup1 = gs.getUser().isMemberOf('support_group_1');
+        
+    })(current, previous);
+
+#### Define Client Script
+In Client Scripts typed `onLoad`, `onChange` or `onSubmit`, you can use the g_scratchpad object to read or set data
+
+    function onLoad() {
+        // When user if not member of the Group 1, the assigned to field should be in ReadOnly mode
+        if(!g_scratchpad.isMemberOfGroup1) {
+            g_form.setReadOnly('assigned_to', true);
+        }
+    }
+    
 
 ***
 ## Limit number of Client Scripts
