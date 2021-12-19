@@ -5,7 +5,7 @@
 * [Set GlideList fields](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#set-glidelist-fields)
 * [Get the display value of a reference field](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#get-the-display-value-of-a-reference-field)
 * [Manage annotation into tabs](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#manage-annotation-into-tabs)
-* [g_scratchpad or how to limit communications Client/Server](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#g_scratchpad-or-how-to-limit-communications-client---server)
+* [g_scratchpad or how to limit communications Client/Server](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#gg_scratchpad-or-how-to-limit-communications-clientserver)
 * [Limit number of Client Scripts](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#limit-number-of-client-scripts)
 * [Check eMail entry](https://github.com/fdlGitHub/ServiceNow/wiki/Client-Scripting#check-email-entry)
 
@@ -74,7 +74,7 @@ In a Business Rule set as `Advanced`, select `display` as `When` this Business R
 In Client Scripts typed `onLoad`, `onChange` or `onSubmit`, you can use the g_scratchpad object to read or set data
 
     function onLoad() {
-        // When user if not member of the Group 1, the assigned to field should be in ReadOnly mode
+        // When user is not member of the Group 1, the assigned to field should be in ReadOnly mode
         if(!g_scratchpad.isMemberOfGroup1) {
             g_form.setReadOnly('assigned_to', true);
         }
