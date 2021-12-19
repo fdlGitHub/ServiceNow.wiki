@@ -8,6 +8,10 @@ Cache Manager
     GlideCacheManager.get('syscache_sys_certificate', 'sys_certificate_cache_key'));
     GlideCacheManager.flush("syscache_sys_certificate");
 
+Scheduler Workers
+
+    gs.pause();
+    gs.resume();
 
 Scheduled import 
 
