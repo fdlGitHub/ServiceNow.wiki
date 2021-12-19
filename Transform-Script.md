@@ -1,4 +1,5 @@
 * [autoSysFields onBefore](https://github.com/fdlGitHub/ServiceNow/wiki/Transform-Script/#autosysfields-onbefore)
+* [Ignore onBefore](https://github.com/fdlGitHub/ServiceNow/wiki/Transform-Script/#ignore-onbefore)
 * [Ignore onAfter](https://github.com/fdlGitHub/ServiceNow/wiki/Transform-Script/#ignore-onafter)
 * [Action for Inserted or Updated records](https://github.com/fdlGitHub/ServiceNow/wiki/Transform-Script/#action-for-inserted-or-updated-records)
 
@@ -8,6 +9,13 @@
 To prevent the automatic setting of the system fields (like sys_created_on, sys_updated_by, etc), the setting as a Field Map is not enough. An onBefore script is needed with the following line:
 
     target.autoSysFields(false);
+
+***
+## Ignore onBefore
+
+    if(action == "update") {
+        ignore = true;
+    }
 
 ***
 ## Ignore onAfter
@@ -27,11 +35,4 @@ A specific action can be done for only inserted or updated records. For that we 
     }
     else if(source.getValue("sys_import_state") === 'updated') {
         // do an action on updated records
-    }
-
-***
-## onBefore transform
-
-    if(action == "update") {
-        ignore = true;
     }
