@@ -25,3 +25,12 @@ Index are done as BTREE type.
 That means, indexes are used with the >, >=, =, <=, < or BETWEEN operators, as well as for LIKE comparisons that begin with a constant.
 
 Needs confirmation but looks like we can do 'field1, field2' and 'field2, field1' as indexes.
+
+Task:
+sys_class_name,number
+sys_class_name,active
+active,sys_class_name,number
+sys_class_name,a_ref_1,state,opened_by
+sys_class_name,a_ref_1,a_ref_5
+sys_class_name,a_ref_1,sys_created_on
+sys_class_name,state,expected_start
