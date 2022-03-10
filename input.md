@@ -2,6 +2,8 @@ System Property
 
     gs.setProperty('property_name', property_value);
     GlideProperties.getBoolean('glide.discovery.debug.ci_identification', false);
+    GlideProperties.getInt('glide.email_diag.threshold.smtp_sender.runtime', 10000);
+    GlideProperties.get("glide.approval.delegation.version", "v1");
 
 
 Cache Manager
