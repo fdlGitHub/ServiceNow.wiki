@@ -13,6 +13,14 @@ Scheduler Workers
     gs.pause();
     gs.resume();
 
+GSLog
+
+    System Property Choice list
+    Choices: Emergency=emerg, Alert=alert, Critical=crit, Error=err, Warning=warning, Notice=notice, Info=info, Debug=debug
+    
+	var log = new global.GSLog('system_property_name', 'Source');
+	log.includeTimestamp();
+
 Scheduled import 
 
     var gdt = new GlideDateTime();
