@@ -1,6 +1,7 @@
 System Property
 
     gs.setProperty('property_name', property_value);
+    GlideProperties.getBoolean('glide.discovery.debug.ci_identification', false);
 
 
 Cache Manager
