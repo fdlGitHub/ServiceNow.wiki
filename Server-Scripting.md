@@ -280,7 +280,7 @@ ServiceNow Documentation : [GetDecryptedValue](https://developer.servicenow.com/
 ## URL - Use another field as sys_id
 By using the sysparm_refkey parameter into a URL, you can open the form of a record by using another key than the sys_id
 
-    https://instancename.service-now.com/sys_dictionary.do?sys_id=assignmentgroup&sysref_key=element
+    https://instancename.service-now.com/sys_dictionary.do?sys_id=assignmentgroup&sysparm_refkey=element
 
 ***
 ## URL - Open JSON view
