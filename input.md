@@ -11,6 +11,10 @@ Cache Manager
     GlideCacheManager.get('syscache_sys_certificate', 'sys_certificate_cache_key'));
     GlideCacheManager.flush("syscache_sys_certificate");
 
+https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0695145
+    GlideTableManager.invalidateTable('table_name');
+    GlideCacheManager.flushTable('table_name');
+
 Scheduler Workers
 
     gs.pause();
