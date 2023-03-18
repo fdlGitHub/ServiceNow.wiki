@@ -18,6 +18,7 @@
 * [Get node info](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-node-info)
 * [Get Java version](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-java-version)
 * [Database Aliases](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#database-aliases)
+* [Refresh Table Cache](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#refresh-table-cache)
 
 DEPRECEATED
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
@@ -326,6 +327,16 @@ To make sure that this job will not get stuck at some point (node offline, clone
 Database aliases are stored into sys_storage_table_alias for tables.
 
 Database aliases are stored into sys_storage_alias for fields.
+
+***
+## Refresh Table Cache
+Following script has to be executed as a background script on one node; it will automatically flush the cache of all other application nodes
+
+    GlideTableManager.invalidateTable('table_name');
+    GlideCacheManager.flushTable('table_name');
+
+Documentation: [KB0695145 - Table alters via update set sometimes do not invalidate cache correctly on other nodes](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0695145)
+
 
 
 # DEPRECEATED
