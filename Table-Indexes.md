@@ -63,8 +63,8 @@ List of indexes:
 * field_name_3, field_name_1, field_name_4, field_name_2
 * field_name_3, field_name_2, field_name_1, field_name_4
 * field_name_3, field_name_2, field_name_4, field_name_1
-* field_name_3, field_name_4, field_name_2, field_name_2
-* field_name_3, field_name_4, field_name_3, field_name_1
+* field_name_3, field_name_4, field_name_1, field_name_2
+* field_name_3, field_name_4, field_name_2, field_name_1
 * field_name_4, field_name_1, field_name_2, field_name_3
 * field_name_4, field_name_1, field_name_3, field_name_2
 * field_name_4, field_name_2, field_name_1, field_name_3
