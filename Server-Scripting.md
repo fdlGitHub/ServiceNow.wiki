@@ -4,6 +4,7 @@
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
 * [Check if user is impersonating](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#check-if-user-is-impersonating)
+* [Date in any format](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#date-in-any-format)
 * [Check catalog visibility](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#check-catalog-visibility)
 * [Script Include : Multiple Inclusion](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#script-include--multiple-inclusion)
 * [Force an update on record(s)](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#force-an-update-on-records)
@@ -133,6 +134,14 @@ To check visibility (user criteria) of categories and catalog items
 
     GlideappCategory.get(CATEGORY_SYS_ID).canView()
     GlideappCatalogItem.get(CAT_ITEM_SYS_ID).canView()
+
+
+***
+## Date in any format
+Format available here: https://docs.oracle.com/javase/10/docs/api/java/text/SimpleDateFormat.html
+
+    new GlideDate().getByFormat('dd.MM.yyyy HH:mm:ss.SSS')
+
 
 ***
 ## Script Include : Multiple Inclusion
