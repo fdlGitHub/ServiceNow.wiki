@@ -32,6 +32,7 @@ DEPRECEATED
     gr.groupBy('<field_name>');
     gr.addHaving('COUNT', '>', 1);
     gr.query();
+    //Use gr.addHaving('COUNT', '>', 0); and !gr.next() when searching to know if a record is not present
 
 ***
 ## Dot-Walking or getRefRecord
