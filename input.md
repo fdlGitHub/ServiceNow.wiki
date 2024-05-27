@@ -1,3 +1,5 @@
+new GlideDate().getByFormat('yyyy-MM-dd HH:mm:ss.SSS')
+
 System Property
 
     gs.setProperty('property_name', property_value);
