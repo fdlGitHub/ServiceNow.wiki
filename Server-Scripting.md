@@ -4,6 +4,7 @@
 * [Evaluate a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting/#evaluate-a-script)
 * [Impersonate a user in a script](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#impersonate-a-user-in-a-script)
 * [Check if user is impersonating](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#check-if-user-is-impersonating)
+* [Tiny URL](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#tiny-url)
 * [Date in any format](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#date-in-any-format)
 * [Check catalog visibility](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#check-catalog-visibility)
 * [Script Include : Multiple Inclusion](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#script-include--multiple-inclusion)
@@ -135,6 +136,14 @@ To check visibility (user criteria) of categories and catalog items
 
     GlideappCategory.get(CATEGORY_SYS_ID).canView()
     GlideappCatalogItem.get(CAT_ITEM_SYS_ID).canView()
+
+
+***
+## Tiny URL
+To be used with sysparm_tiny
+
+     var tinyUrl = new GlideTinyURL().createTinyURL(tableName + "_list.do?sysparm_query=sys_idIN" + sysIdList);
+     return tinyUrl;
 
 
 ***
