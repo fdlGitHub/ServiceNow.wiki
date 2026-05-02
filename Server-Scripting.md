@@ -21,7 +21,7 @@
 * [Get Java version](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-java-version)
 * [Database Aliases](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#database-aliases)
 * [Refresh Table Cache](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#refresh-table-cache)
-* [Enable SQL logs](https://github.com/fdlGitHub/ServiceNow/wiki/Enable-SQL-logs)
+* [Enable SQL logs](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#enable-sql-logs)
 
 DEPRECEATED
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
