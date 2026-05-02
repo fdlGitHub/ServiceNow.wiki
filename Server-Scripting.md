@@ -21,6 +21,7 @@
 * [Get Java version](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#get-java-version)
 * [Database Aliases](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#database-aliases)
 * [Refresh Table Cache](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#refresh-table-cache)
+* [Enable SQL logs](https://github.com/fdlGitHub/ServiceNow/wiki/Enable-SQL-logs)
 
 DEPRECEATED
 * [Move field from Parent table to Child table](https://github.com/fdlGitHub/ServiceNow/wiki/Server-Scripting#move-field-from-parent-table-to-child-table)
@@ -356,6 +357,14 @@ Following script has to be executed as a background script on one node; it will 
 
 Documentation: [KB0695145 - Table alters via update set sometimes do not invalidate cache correctly on other nodes](https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB0695145)
 
+***
+## Enable SQL logs
+
+    gs.trace(true);
+    
+    // Your script here
+    
+    gs.trace(false);
 
 
 # DEPRECEATED
